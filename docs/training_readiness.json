@@ -1,0 +1,16 @@
+{
+  "implemented": [
+    "licensed_split_builder",
+    "action_only_sft",
+    "frozen_reference_dpo",
+    "sampled_reinforce"
+  ],
+  "training_run_in_this_evaluation": false,
+  "reason": "platform evaluation does not load trainable weights or training dependencies",
+  "platform_improvement_claim": false,
+  "required_resources": [
+    "authorized local causal LM weights",
+    "optional training dependencies",
+    "appropriate training compute"
+  ]
+}

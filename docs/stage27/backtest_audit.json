@@ -1,0 +1,174 @@
+[
+  {
+    "case_id": "backtest-01",
+    "data_mode": "controlled",
+    "recorded_base_status": "verified",
+    "base_passed": true,
+    "generated_code_received": true,
+    "input_data_accepted": null,
+    "metamorphic_checks": [],
+    "verification_mode": "saved_server_sandbox_result_plus_trusted_oracle_recomputation",
+    "oracle_gross": 0.089,
+    "observed_gross": 0.089,
+    "oracle_net": 0.0857142989,
+    "observed_net": 0.0857142989,
+    "oracle_positions": [
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "observed_positions": [
+      0,
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "case_id": "backtest-02",
+    "data_mode": "controlled",
+    "recorded_base_status": "verified",
+    "base_passed": true,
+    "generated_code_received": true,
+    "input_data_accepted": null,
+    "metamorphic_checks": [
+      {
+        "transform": "higher_cost",
+        "passed": true,
+        "execution_status": "executed"
+      }
+    ],
+    "verification_mode": "saved_server_sandbox_result_plus_trusted_oracle_recomputation",
+    "oracle_gross": 0.089,
+    "observed_gross": 0.089,
+    "oracle_net": 0.0726373625,
+    "observed_net": 0.0726373625,
+    "oracle_positions": [
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "observed_positions": [
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "case_id": "backtest-03",
+    "data_mode": "controlled",
+    "recorded_base_status": "verified",
+    "base_passed": true,
+    "generated_code_received": true,
+    "input_data_accepted": null,
+    "metamorphic_checks": [
+      {
+        "transform": "future_mutation",
+        "passed": true,
+        "execution_status": "executed"
+      }
+    ],
+    "verification_mode": "saved_server_sandbox_result_plus_trusted_oracle_recomputation",
+    "oracle_gross": 0.038116181051859994,
+    "observed_gross": 0.03811618105185954,
+    "oracle_net": 0.03502477273907348,
+    "observed_net": 0.03502477273907356,
+    "oracle_positions": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "observed_positions": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "case_id": "backtest-04",
+    "data_mode": "controlled",
+    "recorded_base_status": "mismatch",
+    "base_passed": false,
+    "generated_code_received": true,
+    "input_data_accepted": null,
+    "metamorphic_checks": [
+      {
+        "transform": "future_mutation",
+        "passed": true,
+        "execution_status": "executed"
+      }
+    ],
+    "verification_mode": "saved_server_sandbox_result_plus_trusted_oracle_recomputation",
+    "oracle_gross": 0.07031479847013827,
+    "observed_gross": 0.019791094007696408,
+    "oracle_net": 0.06611123541406266,
+    "observed_net": 0.015737501753336325,
+    "oracle_positions": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "observed_positions": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "case_id": "backtest-07",
+    "data_mode": "live",
+    "recorded_base_status": "insufficient_delivery",
+    "base_passed": false,
+    "generated_code_received": true,
+    "input_data_accepted": false,
+    "metamorphic_checks": [],
+    "verification_mode": "saved_server_sandbox_result_plus_trusted_oracle_recomputation"
+  },
+  {
+    "case_id": "backtest-09",
+    "data_mode": "live",
+    "recorded_base_status": "insufficient_delivery",
+    "base_passed": false,
+    "generated_code_received": true,
+    "input_data_accepted": false,
+    "metamorphic_checks": [],
+    "verification_mode": "saved_server_sandbox_result_plus_trusted_oracle_recomputation"
+  },
+  {
+    "case_id": "backtest-10",
+    "data_mode": "live",
+    "recorded_base_status": "insufficient_delivery",
+    "base_passed": false,
+    "generated_code_received": false,
+    "input_data_accepted": false,
+    "metamorphic_checks": [],
+    "verification_mode": "saved_server_sandbox_result_plus_trusted_oracle_recomputation"
+  }
+]

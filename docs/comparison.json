@@ -1,0 +1,17 @@
+{
+  "metric": "numeric_accuracy",
+  "left": "standard",
+  "right": "deep",
+  "paired_base_cases": 4,
+  "direction": "right_minus_left",
+  "cluster": "case_id",
+  "seed": 42,
+  "status": "exploratory",
+  "mean_difference": 0.0,
+  "ci95": [
+    0.0,
+    0.0
+  ],
+  "iterations": 2000,
+  "limitation": "Case clusters only; issuer/event overlaps require a coarser dataset cluster before confirmatory use. No multiple-testing significance claim."
+}

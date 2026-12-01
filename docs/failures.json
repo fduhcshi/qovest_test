@@ -1,0 +1,145 @@
+{
+  "failures": [
+    {
+      "run_ref": "run-00005",
+      "case_id": "synthetic-episode",
+      "step": 4,
+      "metric": "q2_revenue",
+      "category": "numeric_or_scope_mismatch",
+      "severity": "major",
+      "observed": 270,
+      "expected": 300,
+      "first_visible_location": "cases/run-00005/turns/business-004/claims.json",
+      "attribution": "visible_answer_only_internal_origin_unknown"
+    },
+    {
+      "run_ref": "run-00005",
+      "case_id": "synthetic-episode",
+      "step": 4,
+      "metric": "q2_profit",
+      "category": "numeric_or_scope_mismatch",
+      "severity": "major",
+      "observed": 25,
+      "expected": 30,
+      "first_visible_location": "cases/run-00005/turns/business-004/claims.json",
+      "attribution": "visible_answer_only_internal_origin_unknown"
+    }
+  ],
+  "observable_graph": [
+    {
+      "from": "run-00001:turn:0:tool:t1",
+      "to": "run-00001:turn:0",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    },
+    {
+      "from": "run-00001:turn:0:tool:delegate-t",
+      "to": "run-00001:turn:0",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    },
+    {
+      "from": "conversation:d6deb7bce81c453d957efc320d5bded9-child",
+      "to": "run-00001:turn:0:tool:delegate-t",
+      "relation": "explicit_subtask_reference",
+      "causal_attribution": "reference_only"
+    },
+    {
+      "from": "run-00001:turn:0:tool:child-t",
+      "to": "run-00001:turn:0",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    },
+    {
+      "from": "run-00002:turn:0:tool:t1",
+      "to": "run-00002:turn:0",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    },
+    {
+      "from": "run-00003:turn:0:tool:t1",
+      "to": "run-00003:turn:0",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    },
+    {
+      "from": "run-00004:turn:0:tool:t1",
+      "to": "run-00004:turn:0",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    },
+    {
+      "from": "run-00005:turn:0:tool:t1",
+      "to": "run-00005:turn:0",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    },
+    {
+      "from": "run-00005:turn:0",
+      "to": "run-00005:turn:1",
+      "relation": "observable_conversation_order",
+      "causal_attribution": "unproven"
+    },
+    {
+      "from": "run-00005:turn:1:tool:t2",
+      "to": "run-00005:turn:1",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    },
+    {
+      "from": "run-00005:turn:1",
+      "to": "run-00005:turn:2",
+      "relation": "observable_conversation_order",
+      "causal_attribution": "unproven"
+    },
+    {
+      "from": "run-00005:turn:2:tool:t3",
+      "to": "run-00005:turn:2",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    },
+    {
+      "from": "run-00005:turn:2",
+      "to": "run-00005:turn:3",
+      "relation": "observable_conversation_order",
+      "causal_attribution": "unproven"
+    },
+    {
+      "from": "run-00005:turn:3:tool:t4",
+      "to": "run-00005:turn:3",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    },
+    {
+      "from": "run-00005:turn:3",
+      "to": "run-00005:turn:4",
+      "relation": "observable_conversation_order",
+      "causal_attribution": "unproven"
+    },
+    {
+      "from": "run-00005:turn:4:tool:t5",
+      "to": "run-00005:turn:4",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    },
+    {
+      "from": "run-00005:turn:4",
+      "to": "run-00005:turn:5",
+      "relation": "observable_conversation_order",
+      "causal_attribution": "unproven"
+    },
+    {
+      "from": "run-00005:turn:5:tool:t6",
+      "to": "run-00005:turn:5",
+      "relation": "tool_presentation_in_message",
+      "causal_attribution": "unproven_final_use"
+    }
+  ],
+  "propagation": {
+    "paired_error_fields": 0,
+    "same_error_value_rate": null,
+    "observations": [],
+    "unobservable_not_counted_as_success": true
+  },
+  "scope": "predefined_targets_and_local_failures_not_exhaustive_hallucination_audit"
+}

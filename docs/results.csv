@@ -1,0 +1,6 @@
+run_ref,case_id,title,family,mode,confirmed_mode,status,artifact_status,evaluation_status,trace_source,data_mode,repeat,attempt,base_run_ref,steps_completed,steps_expected,duration_seconds,tool_calls,numeric_accuracy,numeric_known,numeric_expected,numeric_unknown,numeric_correct,all_turn_numeric_errors,review_pending,collection_messages,error_code
+run-00001,synthetic-report,合成公司条件估值,report,deep,deep,execution_completed,retrieved,needs_review,fixture,controlled,1,1,run-00001,1,1,0.13509435905143619,3,1.0,4,4,0,4,0,3,1,
+run-00002,synthetic-backtest,成本与时间对齐核对,backtest,deep,deep,execution_completed,retrieved,needs_review,fixture,controlled,1,1,run-00002,1,1,0.08740374096669257,1,1.0,3,3,0,3,0,3,0,
+run-00003,synthetic-monitor,事件报警精确率与召回,monitor,light,light,execution_completed,not_required,needs_review,fixture,controlled,1,1,run-00003,1,1,0.12221372104249895,1,,0,0,0,0,0,5,0,
+run-00004,synthetic-futures,期货合约单位与汇率,futures,standard,standard,execution_completed,not_required,needs_review,fixture,controlled,1,1,run-00004,1,1,0.13654591795057058,1,1.0,4,4,0,4,0,3,0,
+run-00005,synthetic-episode,六轮持续研究与重述纠错,report,deep,deep,execution_completed,not_required,needs_review,fixture,controlled,1,1,run-00005,6,6,0.32234459614846855,6,1.0,4,4,0,4,2,3,0,

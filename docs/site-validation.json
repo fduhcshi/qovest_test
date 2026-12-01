@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checked_at": "2026-11-10T09:33:59.237Z",
+  "browser": "Chromium 157.0.8103.39",
+  "offline_file_url": true,
+  "portable_copy": true,
+  "initial_rows": 5,
+  "family_filter_rows": 1,
+  "combined_filter_rows": 1,
+  "csv_subset_verified": true,
+  "png_download_verified": true,
+  "reset_verified": true,
+  "mobile_width": 390,
+  "mobile_overflow": false,
+  "console_errors": [],
+  "external_runtime_requests": [],
+  "local_links_checked": true,
+  "entry_html_bytes": 21728,
+  "initial_resource_bytes": 1072742,
+  "total_directory_bytes": 1164272
+}

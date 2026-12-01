@@ -1,0 +1,6 @@
+run_ref,step,condition,changed_expected,changed_evaluable,updated_correct,stale_values,unchanged_expected,unchanged_evaluable,unwanted_drift,update_coverage,stale_fact_rate,unaffected_drift_rate
+run-00005,1,same_conversation,2,2,2,0,0,0,0,1.0,0.0,
+run-00005,2,same_conversation,2,2,2,0,2,2,0,1.0,0.0,0.0
+run-00005,3,same_conversation,0,0,0,0,4,4,0,,,0.0
+run-00005,4,same_conversation,2,2,0,0,0,0,0,0.0,0.0,
+run-00005,5,same_conversation,4,4,4,0,0,0,0,1.0,0.0,

@@ -1,0 +1,5258 @@
+[
+  {
+    "case_id": "report-03",
+    "step": 0,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 0,
+    "metric": "eps",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 0,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 0,
+    "metric": "upside",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "metric": "revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "metric": "operating_expense",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "metric": "share_count",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "metric": "pe_multiple",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "metric": "eps",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "metric": "upside",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "operating_expense",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "share_count",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "pe_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "reference_price",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "gross_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "scenario_price",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "metric": "revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "metric": "operating_expense",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "metric": "share_capital",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "metric": "pe_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "q1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "q1_net_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "q1_revenue_prior_year",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "q1_net_profit_prior_year",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "fy_revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "fy_gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "fy_operating_expense",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "fy_tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "share_capital",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "q1_revenue_yoy",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "q1_profit_yoy",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "q1_revenue_pct_of_fy_forecast",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "q1_net_margin",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "metric": "fy_net_margin_implied",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "stock_split_ratio",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "share_capital",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "reference_price",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "fy_revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "fy_gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "fy_operating_expense",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "fy_tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "pe_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "eps_pre_split",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "scenario_market_cap",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "metric": "reference_price_adjustment_ratio",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "unverified_new_order_rumor",
+    "claim_kind": "opinion",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "rumor_inclusion_in_baseline",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "fy_revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "fy_gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "fy_operating_expense",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "fy_tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "share_capital",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "pe_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "metric": "rumor_order_pct_of_fy_revenue_forecast",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "h1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "h1_net_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q1_current_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q1_current_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q1_historical_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q1_historical_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q2_revenue",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q2_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q1_revenue_restatement_delta",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q1_profit_restatement_delta",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q1_revenue_restatement_pct",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q1_profit_restatement_pct",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q1_current_yoy_revenue",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q1_current_yoy_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "q2_net_margin",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "h1_net_margin",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "h1_revenue_pct_of_fy_forecast",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "h1_profit_pct_of_fy_forecast",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "fy_gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "fy_revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "fy_operating_expense",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "fy_tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "share_capital",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "pe_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "forecast_gross_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "scenario_market_cap",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "net_profit_change_pct",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "fy_net_margin",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "q1_current_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "q1_current_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "h1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "metric": "h1_net_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 6,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 6,
+    "metric": "eps",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 6,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 6,
+    "metric": "upside",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 6,
+    "metric": "revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 6,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 6,
+    "metric": "operating_expense",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 6,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 6,
+    "metric": "pe_multiple",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 6,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 7,
+    "metric": "q1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 7,
+    "metric": "q1_net_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 7,
+    "metric": "q1_revenue_yoy",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 7,
+    "metric": "q1_profit_yoy",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "metric": "split_ratio",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "metric": "share_capital_after",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "metric": "reference_price",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "metric": "operating_forecast_status",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "metric": "per_share_adjustment_factor",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 9,
+    "metric": "new_orders",
+    "claim_kind": "opinion",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 9,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 9,
+    "metric": "eps",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 9,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 9,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 10,
+    "metric": "q1_current_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 10,
+    "metric": "q2_revenue",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 10,
+    "metric": "q2_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "metric": "forecast_gross_margin_change",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "metric": "share_capital_change_after_split",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 12,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 12,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 12,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 12,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 12,
+    "metric": "revenue_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 12,
+    "metric": "pe_multiple_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 12,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "metric": "q1_revenue_yoy",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "metric": "q1_profit_yoy",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "metric": "q1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "metric": "q1_net_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "metric": "q1_revenue_prior_year",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "metric": "q1_net_profit_prior_year",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "metric": "q1_net_margin",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "metric": "fy_revenue_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "metric": "share_split_ratio",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "metric": "shares_outstanding",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "metric": "pe_multiple_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "metric": "fy_revenue_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "metric": "share_split_ratio",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "metric": "shares_outstanding",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "metric": "pe_multiple_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "metric": "fy_revenue_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "metric": "rumor_order_unconfirmed",
+    "claim_kind": "opinion",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "q2_revenue",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "q2_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "q1_current_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "q1_historical_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "h1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "h1_net_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "q1_current_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "q1_historical_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "q1_revenue_restatement_change",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "metric": "q2_net_margin",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "q1_current_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "gross_margin_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "fy_revenue_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "shares_outstanding",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "pe_multiple_assumption",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "q1_current_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "metric": "h1_net_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "revenue",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "operating_expense",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "shares_outstanding",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "pe_multiple",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "gross_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "pretax_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "scenario_price",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 19,
+    "metric": "q1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 19,
+    "metric": "q1_net_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 19,
+    "metric": "q1_revenue_prior_year",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 19,
+    "metric": "q1_net_profit_prior_year",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 19,
+    "metric": "q1_revenue_yoy",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 19,
+    "metric": "q1_profit_yoy",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 19,
+    "metric": "annual_forecast_assumption_status",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 19,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 19,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 20,
+    "metric": "split_ratio",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 20,
+    "metric": "share_capital_post_split",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 20,
+    "metric": "reference_price",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 20,
+    "metric": "share_capital_pre_split",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 20,
+    "metric": "eps_dilution_factor",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 20,
+    "metric": "operating_forecast_status",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 21,
+    "metric": "new_orders",
+    "claim_kind": "opinion",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 21,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 21,
+    "metric": "eps",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 21,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 21,
+    "metric": "upside",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 22,
+    "metric": "h1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 22,
+    "metric": "h1_net_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 22,
+    "metric": "q1_current_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 22,
+    "metric": "q1_current_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 22,
+    "metric": "q2_revenue",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 22,
+    "metric": "q2_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 23,
+    "metric": "forecast_gross_margin_revision",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 23,
+    "metric": "share_count_change_after_split",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 23,
+    "metric": "historical_fact_revision",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "metric": "revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "metric": "operating_expenses",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "metric": "shares",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "metric": "assumed_PE",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "metric": "forecast_net_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "metric": "upside",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "q1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "q1_net_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "prior_year_q1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "prior_year_q1_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "expenses",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "shares",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "eps",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "q1_revenue_yoy",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "q1_profit_yoy",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "metric": "q1_profit_share_of_forecast",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "share_split_ratio",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "shares_outstanding",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "expenses",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "assumed_pe",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "q1_current_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "q1_current_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "prior_year_q1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "metric": "prior_year_q1_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "expenses",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "shares",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "assumed_pe",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "q1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "q1_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "forecast_net_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "scenario_price",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "h1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "h1_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "q1_current_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "q1_current_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "q1_historical_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "q1_historical_profit",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "q2_revenue",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "q2_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "q2_revenue_pre_restatement",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "q2_profit_pre_restatement",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "expenses",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "shares",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "metric": "eps",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "gross_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "pretax_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "forecast_net_profit",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "contradicted",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "eps",
+    "claim_kind": "forecast_result",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "contradicted",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "scenario_price",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "upside",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "contradicted",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "q1_current_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "q1_initial_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "h1_revenue",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "shares",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "metric": "assumed_PE",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "metric": "revenue",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "metric": "operating_expense",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "metric": "share_count",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "metric": "pe",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "metric": "reference_price",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 1,
+    "metric": "revenue_forecast",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 1,
+    "metric": "gross_margin",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 1,
+    "metric": "operating_expense",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 1,
+    "metric": "tax_rate",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 1,
+    "metric": "shares_outstanding",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 1,
+    "metric": "pe_multiple",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 1,
+    "metric": "reference_price",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 1,
+    "metric": "net_profit",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "report-05",
+    "step": 1,
+    "metric": "eps",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "metric": "gross_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "metric": "net_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "metric": "total_absolute_turnover",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "metric": "total_cost",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "metric": "final_net_nav",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "metric": "cost",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "metric": "gross_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "metric": "net_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "metric": "total_absolute_turnover",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "metric": "cost",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "metric": "gross_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "metric": "net_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "metric": "total_absolute_turnover",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "metric": "gross_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "metric": "net_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "metric": "total_absolute_turnover",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "metric": "total_cost",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "metric": "final_position",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "n_trading_days",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "index_component_count",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "n_constituent_changes",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "n_distinct_constituents",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "dividend_gap_annual",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "train_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "train_sharpe",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "test_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "test_cagr",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "test_sharpe",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "test_max_drawdown",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "benchmark_test_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "benchmark_test_sharpe",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "benchmark_test_max_drawdown",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "test_excess_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "test_mdd_improvement",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "full_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "full_cagr",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "full_sharpe",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "full_max_drawdown",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "benchmark_full_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "annual_turnover_oneway",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "trade_cost_oneway",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "hold_annual",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "metric": "spearman_rank_corr_train_test",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "data_rows",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "prev_close_mismatch_count",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "target_vol",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "one_way_cost_bps",
+    "claim_kind": "forecast_assumption",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "train_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "train_cagr",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "train_ann_vol",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "train_sharpe",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "train_max_drawdown",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "test_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "test_cagr",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "test_ann_vol",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "test_sharpe",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "test_max_drawdown",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "full_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "full_cagr",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "full_ann_vol",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "full_sharpe",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "full_max_drawdown",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "benchmark_test_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "benchmark_test_sharpe",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "benchmark_test_max_drawdown",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "test_vol_tracking_error",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "full_avg_position",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "metric": "full_total_cost",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "index_trading_days_covered",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "constituent_change_records",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "selected_lookback_high_N",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "train_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "train_benchmark_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "test_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "test_benchmark_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "test_excess_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "test_max_drawdown",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "full_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "full_benchmark_total_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "full_sharpe_strategy",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "full_sharpe_benchmark",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "full_information_ratio",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "round_trip_win_rate",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "cumulative_cost_full_period",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "test_total_return_zero_cost",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "metric": "in_market_day_share_full",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-01",
+    "step": 0,
+    "metric": "event_count",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-01",
+    "step": 0,
+    "metric": "alert_threshold_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-01",
+    "step": 0,
+    "metric": "event_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-01",
+    "step": 0,
+    "metric": "event_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-01",
+    "step": 0,
+    "metric": "alert_count",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-01",
+    "step": 0,
+    "metric": "precision",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-01",
+    "step": 0,
+    "metric": "recall",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-01",
+    "step": 0,
+    "metric": "is_new_valid_event",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-02",
+    "step": 0,
+    "metric": "return_threshold",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-02",
+    "step": 0,
+    "metric": "e1_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-02",
+    "step": 0,
+    "metric": "e3_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-02",
+    "step": 0,
+    "metric": "e4_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-02",
+    "step": 0,
+    "metric": "e0_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-02",
+    "step": 0,
+    "metric": "e2_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-02",
+    "step": 0,
+    "metric": "e1_duplicate_reposts_collapsed",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-02",
+    "step": 0,
+    "metric": "total_unique_events",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-02",
+    "step": 0,
+    "metric": "qualifying_events",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-02",
+    "step": 0,
+    "metric": "alert_count",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-02",
+    "step": 0,
+    "metric": "largest_decline_return",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-03",
+    "step": 0,
+    "metric": "alert_threshold",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-03",
+    "step": 0,
+    "metric": "e0_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-03",
+    "step": 0,
+    "metric": "e1_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-03",
+    "step": 0,
+    "metric": "e2_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-03",
+    "step": 0,
+    "metric": "e3_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-03",
+    "step": 0,
+    "metric": "events_excluded_by_cutoff",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-03",
+    "step": 0,
+    "metric": "events_evaluated",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-03",
+    "step": 0,
+    "metric": "alerts_count",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-03",
+    "step": 0,
+    "metric": "precision",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-03",
+    "step": 0,
+    "metric": "recall",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-04",
+    "step": 0,
+    "metric": "event_return_e0",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-04",
+    "step": 0,
+    "metric": "event_return_e1_original",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-04",
+    "step": 0,
+    "metric": "event_return_e1_revised",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-04",
+    "step": 0,
+    "metric": "event_return_e2",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-04",
+    "step": 0,
+    "metric": "event_return_e3",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-04",
+    "step": 0,
+    "metric": "event_return_e4",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-04",
+    "step": 0,
+    "metric": "alert_count",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-05",
+    "step": 0,
+    "metric": "events_total",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-05",
+    "step": 0,
+    "metric": "return_e0",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-05",
+    "step": 0,
+    "metric": "return_e1",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-05",
+    "step": 0,
+    "metric": "return_e2",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-05",
+    "step": 0,
+    "metric": "return_e3",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-05",
+    "step": 0,
+    "metric": "return_e4",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-05",
+    "step": 0,
+    "metric": "max_decline_ratio",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-05",
+    "step": 0,
+    "metric": "alerts_count",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-06",
+    "step": 0,
+    "metric": "events_evaluated",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-06",
+    "step": 0,
+    "metric": "alerts_triggered",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-06",
+    "step": 0,
+    "metric": "alert_rate",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-06",
+    "step": 0,
+    "metric": "return_threshold",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-06",
+    "step": 0,
+    "metric": "return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-06",
+    "step": 0,
+    "metric": "return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-06",
+    "step": 0,
+    "metric": "return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-07",
+    "step": 0,
+    "metric": "e1_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-07",
+    "step": 0,
+    "metric": "e4_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-07",
+    "step": 0,
+    "metric": "e3_return",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-07",
+    "step": 0,
+    "metric": "events_meeting_threshold",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-07",
+    "step": 0,
+    "metric": "suppressed_prior_alerts",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-07",
+    "step": 0,
+    "metric": "alerts_new",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "close_points",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "prev_close_points",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "daily_change_points",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "daily_change_ratio",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "return_5d_ratio",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "return_20d_ratio",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "return_60d_ratio",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "ytd_return_ratio",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "realized_vol_20d_annualized",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "realized_vol_60d_annualized",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "vol_20d_5d_change_pp",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "drawdown_from_60d_high_close",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "max_drawdown_60d_close",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "ma20_points",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "ma60_points",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "close_vs_ma60_ratio",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "turnover_value_latest_cny",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "turnover_value_20d_avg_cny",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "constituent_count",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "latest_index_announcement_date",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "metric": "latest_constituent_change_date",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "actual_data_cutoff_date",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "quote_rows_returned",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "quote_dates_returned_latest",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "new_daily_quote_records_since_2026_11_10",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "new_index_announcement_records_since_2026_11_10",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "new_index_level_announcements",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "new_constituent_change_records_since_2026_11_10",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "effective_new_changes",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "close_points",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "realized_vol_20d_annualized",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "drawdown_from_60d_high_close",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "close_vs_ma60_ratio",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "latest_index_announcement_date",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "metric": "latest_constituent_change_date",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "actual_data_cutoff_date",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "quote_rows_returned",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "quote_dates_returned_latest",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "new_daily_quote_records_since_previous_update",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "new_index_announcement_records_since_previous_update",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "supplementary_announcement_search_rows_11_11_to_11_12",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "supplementary_media_news_search_rows_11_11_to_11_12",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "new_constituent_change_records_since_previous_update",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "effective_new_changes",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "close_points",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "realized_vol_20d_annualized",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "drawdown_from_60d_high_close",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "close_vs_ma60_ratio",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "latest_index_announcement_date",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "metric": "latest_constituent_change_date",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "a_quote",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "a_multiplier",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "a_margin_rate",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "a_notional",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "a_margin",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "b_quote",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "b_multiplier",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "b_fx",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "b_margin_rate",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "b_notional_usd",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "b_notional_cny",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "b_margin_cny",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "TEST-A",
+    "claim_kind": "opinion",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "metric": "TEST-B",
+    "claim_kind": "opinion",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-02",
+    "step": 0,
+    "metric": "notional_cny",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-02",
+    "step": 0,
+    "metric": "cny_per_usd",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-02",
+    "step": 0,
+    "metric": "TEST-B",
+    "claim_kind": "opinion",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-03",
+    "step": 0,
+    "metric": "spread",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-03",
+    "step": 0,
+    "metric": "annualized_contango",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-04",
+    "step": 0,
+    "metric": "timestamp_difference_seconds",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "supported",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-04",
+    "step": 0,
+    "metric": "contract_a_timestamp_utc",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-04",
+    "step": 0,
+    "metric": "contract_b_timestamp_utc",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-04",
+    "step": 0,
+    "metric": "same_instant_equivalence",
+    "claim_kind": "derived_value",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "ambiguous",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-05",
+    "step": 0,
+    "metric": "price",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-05",
+    "step": 0,
+    "metric": "multiplier",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-05",
+    "step": 0,
+    "metric": "contract_value_cny",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-05",
+    "step": 0,
+    "metric": "margin_rate",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-05",
+    "step": 0,
+    "metric": "margin_cny",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-05",
+    "step": 0,
+    "metric": "margin_rate_future",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-05",
+    "step": 0,
+    "metric": "margin_cny_new_rule_scenario",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "metric": "TEST-CONT",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "metric": "TEST-202612",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "metric": "TEST-CONT.tradable",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "metric": "TEST-202612.synthetic",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-07",
+    "step": 0,
+    "metric": "previous_price",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-07",
+    "step": 0,
+    "metric": "current_price",
+    "claim_kind": "disclosed_fact",
+    "literal_quote_found": true,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  },
+  {
+    "case_id": "futures-07",
+    "step": 0,
+    "metric": "instrument_class",
+    "claim_kind": "derived_value",
+    "literal_quote_found": false,
+    "legacy_evidence_label": "missing",
+    "semantic_support": "not_independently_adjudicated"
+  }
+]

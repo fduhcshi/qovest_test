@@ -1,0 +1,10 @@
+{
+  "python": "3.10.19",
+  "tests": 66,
+  "failures": 0,
+  "source": "pytest JUnit actual local run",
+  "test_suite_timestamp": "2026-11-10T17:32:25.510297+08:00",
+  "fixture_experiment": "fixture-v2-001",
+  "created_at": "2026-11-10T17:33:23.969743+08:00",
+  "scope": "synthetic_toolchain_validation_only"
+}

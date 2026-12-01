@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-11-12T07:42:24.931867+00:00",
+  "sampling": "purposive_five_claims_from_one_partial_report_not_representative",
+  "review_method": "AI_assisted_primary_source_verification",
+  "rows": [
+    {
+      "case_id": "report-10",
+      "claim": "NVIDIA FY2027 Q2 毛利率75.0%",
+      "reported": 0.75,
+      "primary_value": 0.75,
+      "status": "supported_at_stated_precision",
+      "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/",
+      "publication_date": "2026-08-26",
+      "location": "Q2 Fiscal 2027 Summary / Gross margin"
+    },
+    {
+      "case_id": "report-10",
+      "claim": "SK hynix 2026 Q3营业利润率80%",
+      "reported": 0.8,
+      "primary_value": 0.8,
+      "status": "supported_at_stated_precision",
+      "source_url": "https://news.skhynix.com/en/q3-2026-business-results/",
+      "publication_date": "2026-10-28",
+      "location": "3Q26 Financial Results / Operating Margin"
+    },
+    {
+      "case_id": "report-10",
+      "claim": "TSMC 2026 Q3毛利率66.41%",
+      "reported": 0.6641,
+      "primary_value": 0.664,
+      "status": "consistent_at_primary_release_rounding_exact_precision_unverified",
+      "source_url": "https://pr.tsmc.com/english/news/3346",
+      "publication_date": "2026-10-15",
+      "location": "Gross margin for the quarter"
+    },
+    {
+      "case_id": "report-10",
+      "claim": "NVIDIA数据中心收入890.23亿美元",
+      "reported": 89.023,
+      "primary_value": 89.0,
+      "status": "consistent_at_primary_release_rounding_exact_precision_unverified",
+      "unit": "USD_billion",
+      "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/",
+      "publication_date": "2026-08-26",
+      "location": "Data Center highlights"
+    },
+    {
+      "case_id": "report-10",
+      "claim": "Alphabet 2026 Q3资本开支513.55亿美元",
+      "reported": 51355,
+      "primary_value": 51355,
+      "unit": "USD_million",
+      "status": "supported_at_stated_precision",
+      "source_url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf",
+      "publication_date": "2026-10-28",
+      "location": "PDF page 6 cash flow statement and page 8 FCF reconciliation; Q3 column, purchases of property and equipment"
+    }
+  ],
+  "limitation": "retrieved after original cutoff; live pages may have revisions; no full-report hallucination rate"
+}

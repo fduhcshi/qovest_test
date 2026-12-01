@@ -1,0 +1,55 @@
+run:
+  online: false
+  seed: 42
+  output_dir: outputs
+  dataset_path: examples/cases.jsonl
+  selected_mode: auto
+  repetitions: 1
+  max_attempts: 3
+  batch_size: 10
+  retry_backoff_seconds: 5
+  condition: same_conversation
+  max_cases: 40
+  max_active_jobs: 10
+  max_user_messages: 900
+  max_wall_time_seconds: 172800
+http:
+  connect_timeout_seconds: 15
+  read_idle_timeout_seconds: 120
+  stream_connection_seconds: 900
+  task_deadline_seconds: 7200
+  safe_get_max_retries: 3
+  poll_interval_seconds: 15
+session:
+  keepalive_enabled: true
+  keepalive_interval_seconds: 300
+  persist_server_cookies: true
+  wait_for_credentials: true
+  credential_poll_seconds: 30
+  credential_wait_seconds: 86400
+  expiry_warning_seconds: 3600
+collection:
+  include_subtasks: true
+  max_subtask_depth: 3
+  max_subtasks: 30
+  read_tool_details: true
+  max_tool_details: 5
+  artifact_readback: true
+  max_readback_messages_per_case: 3
+evaluation:
+  mode: rule
+  manual_review: true
+  external_judge_enabled: false
+monitoring:
+  execution_mode: replay
+  native_scheduler_enabled: false
+backtest:
+  local_execution_enabled: false
+  sandbox_timeout_seconds: 30
+  sandbox_memory_mib: 256
+  sandbox_output_mib: 16
+reporting:
+  progress_interval_seconds: 30
+  build_site: true
+  health_interval_seconds: 1800
+

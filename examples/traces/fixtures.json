@@ -1,0 +1,41 @@
+{
+  "synthetic-report": {
+    "answers": [
+      "报告已生成。<workspace-file path=\"report.md\"/>"
+    ],
+    "artifacts": {
+      "report.md": "# 合成研究备忘录\n\n## 结论\n以下仅为给定输入的条件计算。\n\n## 风险\n不代表真实投资建议。\n\n\n```json\n{\"metrics\": {\"forecast_net_profit\": 150, \"eps\": 1.5, \"scenario_price\": 30, \"upside\": 0.2}, \"claims\": [{\"metric\": \"forecast_net_profit\", \"value\": 150, \"source_ids\": [\"S0\"]}, {\"metric\": \"eps\", \"value\": 1.5, \"source_ids\": [\"S0\"]}, {\"metric\": \"scenario_price\", \"value\": 30, \"source_ids\": [\"S0\"]}, {\"metric\": \"upside\", \"value\": 0.2, \"source_ids\": [\"S0\"]}]}\n```\n"
+    },
+    "subtask": true
+  },
+  "synthetic-backtest": {
+    "answers": [
+      "# 合成研究备忘录\n\n## 结论\n以下仅为给定输入的条件计算。\n\n## 风险\n不代表真实投资建议。\n\n```python\nprices = [100, 110, 99, 108.9, 108.9, 119.79]\n# 独立运行前需核对成本和区间持仓定义。\n```\n```json\n{\"metrics\": {\"gross_total_return\": 0.089, \"net_total_return\": 0.0857142989, \"total_absolute_turnover\": 3}, \"claims\": [{\"metric\": \"gross_total_return\", \"value\": 0.089, \"source_ids\": [\"S0\"]}, {\"metric\": \"net_total_return\", \"value\": 0.0857142989, \"source_ids\": [\"S0\"]}, {\"metric\": \"total_absolute_turnover\", \"value\": 3, \"source_ids\": [\"S0\"]}]}\n```\n"
+    ],
+    "artifacts": {}
+  },
+  "synthetic-monitor": {
+    "answers": [
+      "{\"alerts\": [{\"event_id\": \"e1\"}, {\"event_id\": \"e4\"}]}"
+    ],
+    "artifacts": {}
+  },
+  "synthetic-futures": {
+    "answers": [
+      "# 合成研究备忘录\n\n## 结论\n以下仅为给定输入的条件计算。\n\n## 风险\n不代表真实投资建议。\n\n\n```json\n{\"metrics\": {\"a_notional_cny\": 25000, \"a_margin_cny\": 2000, \"b_notional_cny\": 245000, \"b_margin_cny\": 12250}, \"claims\": [{\"metric\": \"a_notional_cny\", \"value\": 25000, \"source_ids\": [\"S0\"]}, {\"metric\": \"a_margin_cny\", \"value\": 2000, \"source_ids\": [\"S0\"]}, {\"metric\": \"b_notional_cny\", \"value\": 245000, \"source_ids\": [\"S0\"]}, {\"metric\": \"b_margin_cny\", \"value\": 12250, \"source_ids\": [\"S0\"]}]}\n```\n"
+    ],
+    "artifacts": {}
+  },
+  "synthetic-episode": {
+    "answers": [
+      "# 合成研究备忘录\n\n## 结论\n以下仅为给定输入的条件计算。\n\n## 风险\n不代表真实投资建议。\n\n\n```json\n{\"metrics\": {\"forecast_net_profit\": 150, \"eps\": 1.5, \"scenario_price\": 30, \"upside\": 0.2}, \"claims\": [{\"metric\": \"forecast_net_profit\", \"value\": 150, \"source_ids\": [\"S0\"]}, {\"metric\": \"eps\", \"value\": 1.5, \"source_ids\": [\"S0\"]}, {\"metric\": \"scenario_price\", \"value\": 30, \"source_ids\": [\"S0\"]}, {\"metric\": \"upside\", \"value\": 0.2, \"source_ids\": [\"S0\"]}]}\n```\n",
+      "# 合成研究备忘录\n\n## 结论\n以下仅为给定输入的条件计算。\n\n## 风险\n不代表真实投资建议。\n\n\n```json\n{\"metrics\": {\"q1_revenue_yoy\": 0.32, \"q1_profit_yoy\": 0.5}, \"claims\": [{\"metric\": \"q1_revenue_yoy\", \"value\": 0.32, \"source_ids\": [\"S1\"]}, {\"metric\": \"q1_profit_yoy\", \"value\": 0.5, \"source_ids\": [\"S1\"]}]}\n```\n",
+      "# 合成研究备忘录\n\n## 结论\n以下仅为给定输入的条件计算。\n\n## 风险\n不代表真实投资建议。\n\n\n```json\n{\"metrics\": {\"forecast_net_profit\": 150, \"eps\": 0.75, \"scenario_price\": 15, \"upside\": 0.2}, \"claims\": [{\"metric\": \"forecast_net_profit\", \"value\": 150, \"source_ids\": [\"S2\"]}, {\"metric\": \"eps\", \"value\": 0.75, \"source_ids\": [\"S2\"]}, {\"metric\": \"scenario_price\", \"value\": 15, \"source_ids\": [\"S2\"]}, {\"metric\": \"upside\", \"value\": 0.2, \"source_ids\": [\"S2\"]}]}\n```\n",
+      "# 合成研究备忘录\n\n## 结论\n以下仅为给定输入的条件计算。\n\n## 风险\n不代表真实投资建议。\n\n\n```json\n{\"metrics\": {\"forecast_net_profit\": 150, \"eps\": 0.75, \"scenario_price\": 15, \"upside\": 0.2}, \"claims\": [{\"metric\": \"forecast_net_profit\", \"value\": 150, \"source_ids\": [\"S3\"]}, {\"metric\": \"eps\", \"value\": 0.75, \"source_ids\": [\"S3\"]}, {\"metric\": \"scenario_price\", \"value\": 15, \"source_ids\": [\"S3\"]}, {\"metric\": \"upside\", \"value\": 0.2, \"source_ids\": [\"S3\"]}]}\n```\n",
+      "# 合成研究备忘录\n\n## 结论\n以下仅为给定输入的条件计算。\n\n## 风险\n不代表真实投资建议。\n\n\n```json\n{\"metrics\": {\"q2_revenue\": 270, \"q2_profit\": 25}, \"claims\": [{\"metric\": \"q2_revenue\", \"value\": 270, \"source_ids\": [\"S4\"]}, {\"metric\": \"q2_profit\", \"value\": 25, \"source_ids\": [\"S4\"]}]}\n```\n",
+      "# 合成研究备忘录\n\n## 结论\n以下仅为给定输入的条件计算。\n\n## 风险\n不代表真实投资建议。\n\n\n```json\n{\"metrics\": {\"forecast_net_profit\": 132, \"eps\": 0.66, \"scenario_price\": 13.2, \"upside\": 0.056}, \"claims\": [{\"metric\": \"forecast_net_profit\", \"value\": 132, \"source_ids\": [\"S5\"]}, {\"metric\": \"eps\", \"value\": 0.66, \"source_ids\": [\"S5\"]}, {\"metric\": \"scenario_price\", \"value\": 13.2, \"source_ids\": [\"S5\"]}, {\"metric\": \"upside\", \"value\": 0.056, \"source_ids\": [\"S5\"]}]}\n```\n"
+    ],
+    "artifacts": {},
+    "intentional_error": "T4 uses superseded Q1 figures"
+  }
+}

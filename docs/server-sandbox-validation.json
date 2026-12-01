@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "oracle_comparison": true,
+  "network_blocked": true,
+  "credential_home_not_mounted": true,
+  "process_creation_denied": true,
+  "nonfinite_output_rejected": true,
+  "engine": {
+    "available": true,
+    "engine": "bubblewrap+prlimit",
+    "network": "unshared",
+    "credentials_mounted": false
+  }
+}

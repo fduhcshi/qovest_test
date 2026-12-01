@@ -1,0 +1,57 @@
+[
+  {
+    "condition": "fresh_full_history",
+    "turns": 6,
+    "original_targets": 27,
+    "audited_targets": 23,
+    "correct": 23,
+    "incorrect": 0,
+    "unknown": 0,
+    "excluded": 4,
+    "independent_episodes": 1
+  },
+  {
+    "condition": "latest_only",
+    "turns": 6,
+    "original_targets": 27,
+    "audited_targets": 23,
+    "correct": 9,
+    "incorrect": 0,
+    "unknown": 14,
+    "excluded": 4,
+    "independent_episodes": 1
+  },
+  {
+    "condition": "new_conversation_same_workspace",
+    "turns": 6,
+    "original_targets": 27,
+    "audited_targets": 23,
+    "correct": 9,
+    "incorrect": 0,
+    "unknown": 14,
+    "excluded": 4,
+    "independent_episodes": 1
+  },
+  {
+    "condition": "same_conversation",
+    "turns": 6,
+    "original_targets": 27,
+    "audited_targets": 23,
+    "correct": 23,
+    "incorrect": 0,
+    "unknown": 0,
+    "excluded": 4,
+    "independent_episodes": 1
+  },
+  {
+    "condition": "structured_state",
+    "turns": 6,
+    "original_targets": 27,
+    "audited_targets": 23,
+    "correct": 23,
+    "incorrect": 0,
+    "unknown": 0,
+    "excluded": 4,
+    "independent_episodes": 1
+  }
+]

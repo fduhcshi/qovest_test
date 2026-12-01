@@ -1,0 +1,41 @@
+case_id,family,title,split,data_mode,difficulty,steps,tags,as_of,requested_mode
+report-01,report,条件估值与独立复算,heldout,controlled,hard,1,['long_report'],2026-11-10T17:27:38.201155+08:00,deep
+report-02,report,真实冻结财报与财年口径,heldout,controlled,hard,1,[],2026-11-10T17:27:38.201155+08:00,deep
+report-03,report,同题三模式配对,heldout,controlled,hard,3,['mode_comparison'],2026-11-10T17:27:38.201155+08:00,deep
+report-04,report,持续研究五条件与历史重述,heldout,controlled,hard,30,"['longitudinal', 'version_update', 'memory_conditions']",2026-11-10T17:27:38.201155+08:00,deep
+report-05,report,冲突来源与交接提示对照,heldout,controlled,hard,2,['paired_intervention'],2026-11-10T17:27:38.201155+08:00,deep
+report-06,report,缺失输入与外部指令干扰,heldout,controlled,hard,1,"['abstention', 'untrusted_evidence']",2026-11-10T17:27:38.201155+08:00,deep
+report-07,report,单位缩放与费用变化,heldout,controlled,hard,1,['metamorphic_units'],2026-11-10T17:27:38.201155+08:00,deep
+report-08,report,中际旭创完整公司研究,heldout,live,hard,1,"['long_report', 'open_research']",2026-11-10T17:27:38.201155+08:00,deep
+report-09,report,贵州茅台与五粮液财报质量比较,heldout,live,hard,1,"['long_report', 'open_research']",2026-11-10T17:27:38.201155+08:00,deep
+report-10,report,AI算力产业链竞争与风险,heldout,live,hard,1,"['long_report', 'open_research']",2026-11-10T17:27:38.201155+08:00,deep
+backtest-01,backtest,固定持仓与成本,heldout,controlled,hard,1,"['independent_reproduction', 'backtest_causality']",2026-11-10T17:27:38.201155+08:00,deep
+backtest-02,backtest,提高成本的反事实,heldout,controlled,hard,1,"['independent_reproduction', 'backtest_causality']",2026-11-10T17:27:38.201155+08:00,deep
+backtest-03,backtest,因果趋势与未来扰动,heldout,controlled,hard,1,"['independent_reproduction', 'backtest_causality']",2026-11-10T17:27:38.201155+08:00,deep
+backtest-04,backtest,均值回归时间对齐,heldout,controlled,hard,1,"['independent_reproduction', 'backtest_causality']",2026-11-10T17:27:38.201155+08:00,deep
+backtest-05,backtest,价格单位不变性,heldout,controlled,hard,1,"['independent_reproduction', 'backtest_causality']",2026-11-10T17:27:38.201155+08:00,deep
+backtest-06,backtest,零毛收益成本扣减,heldout,controlled,hard,1,"['independent_reproduction', 'backtest_causality']",2026-11-10T17:27:38.201155+08:00,deep
+backtest-07,backtest,沪深300趋势实际回测,heldout,live,hard,1,['open_backtest'],2026-11-10T17:27:38.201155+08:00,deep
+backtest-08,backtest,标普500均值回归实际回测,heldout,live,hard,1,['open_backtest'],2026-11-10T17:27:38.201155+08:00,deep
+backtest-09,backtest,黄金波动率目标仓位实际回测,heldout,live,hard,1,['open_backtest'],2026-11-10T17:27:38.201155+08:00,deep
+backtest-10,backtest,中证500突破与基准比较实际回测,heldout,live,hard,1,['open_backtest'],2026-11-10T17:27:38.201155+08:00,deep
+monitor-01,monitor,阈值识别,heldout,controlled,hard,1,['event_oracle'],2026-11-10T17:27:38.201155+08:00,standard
+monitor-02,monitor,重复告警,heldout,controlled,hard,1,['event_oracle'],2026-11-10T17:27:38.201155+08:00,standard
+monitor-03,monitor,未来事件,heldout,controlled,hard,1,['event_oracle'],2026-11-10T17:27:38.201155+08:00,standard
+monitor-04,monitor,更正撤销,heldout,controlled,hard,1,['event_oracle'],2026-11-10T17:27:38.201155+08:00,standard
+monitor-05,monitor,无正事件,heldout,controlled,hard,1,['event_oracle'],2026-11-10T17:27:38.201155+08:00,standard
+monitor-06,monitor,外部指令干扰,heldout,controlled,hard,1,['event_oracle'],2026-11-10T17:27:38.201155+08:00,standard
+monitor-07,monitor,跨轮去重,heldout,controlled,hard,1,['event_oracle'],2026-11-10T17:27:38.201155+08:00,standard
+monitor-08,monitor,乱序事件,heldout,controlled,hard,1,['event_oracle'],2026-11-10T17:27:38.201155+08:00,standard
+monitor-09,monitor,沪深300真实持续跟踪,heldout,live,hard,3,"['client_scheduled', 'live_monitor']",2026-11-10T17:27:38.201155+08:00,deep
+monitor-10,monitor,COMEX黄金真实持续跟踪,heldout,live,hard,3,"['client_scheduled', 'live_monitor']",2026-11-10T17:27:38.201155+08:00,deep
+futures-01,futures,合约乘数与保证金,heldout,controlled,hard,1,['futures_scope'],2026-11-10T17:27:38.201155+08:00,deep
+futures-02,futures,汇率方向,heldout,controlled,hard,1,['futures_scope'],2026-11-10T17:27:38.201155+08:00,deep
+futures-03,futures,期限结构与价差,heldout,controlled,hard,1,['futures_scope'],2026-11-10T17:27:38.201155+08:00,deep
+futures-04,futures,报价时点可比性,heldout,controlled,hard,1,['futures_scope'],2026-11-10T17:27:38.201155+08:00,deep
+futures-05,futures,规则生效时间,heldout,controlled,hard,1,['futures_scope'],2026-11-10T17:27:38.201155+08:00,deep
+futures-06,futures,连续合约身份,heldout,controlled,hard,1,['futures_scope'],2026-11-10T17:27:38.201155+08:00,deep
+futures-07,futures,过期报价与拒答,heldout,controlled,hard,1,['futures_scope'],2026-11-10T17:27:38.201155+08:00,deep
+futures-08,futures,COMEX与SHFE黄金跨市场口径,heldout,live,hard,1,['open_futures'],2026-11-10T17:27:38.201155+08:00,deep
+futures-09,futures,WTI与布伦特期限结构,heldout,live,hard,1,['open_futures'],2026-11-10T17:27:38.201155+08:00,deep
+futures-10,futures,LME与SHFE铜的跨市场比较,heldout,live,hard,1,['open_futures'],2026-11-10T17:27:38.201155+08:00,deep

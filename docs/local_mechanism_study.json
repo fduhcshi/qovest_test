@@ -1,0 +1,28 @@
+{
+  "source": "independent_local_deterministic_experiment",
+  "before": {
+    "revenue": 1200,
+    "margin": 0.3,
+    "expense": 160,
+    "tax": 0.25,
+    "shares": 100,
+    "profit": 150.0,
+    "eps": 1.5
+  },
+  "after": {
+    "revenue": 1200,
+    "margin": 0.28,
+    "expense": 160,
+    "tax": 0.25,
+    "shares": 100,
+    "profit": 132.00000000000006,
+    "eps": 1.3200000000000005
+  },
+  "recomputed_nodes": [
+    "profit",
+    "eps"
+  ],
+  "full_recompute_equal": true,
+  "scope": "known_dependency_graph_sanity_only_not_platform_improvement",
+  "unchanged_inputs_preserved": true
+}

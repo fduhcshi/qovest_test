@@ -1,0 +1,6 @@
+base_run_ref,case_id,family,data_mode,cluster,attempts,first_execution_success,eventual_execution_success,delivery_status,numeric_accuracy,numeric_known,numeric_expected,first_numeric_errors,all_attempt_numeric_errors,evaluation_status,code_reproduction
+run-00001,synthetic-report,report,controlled,synthetic-report,1,True,True,retrieved,1.0,4,4,0,0,needs_review,
+run-00002,synthetic-backtest,backtest,controlled,synthetic-backtest,1,True,True,retrieved,1.0,3,3,0,0,needs_review,insufficient_delivery
+run-00003,synthetic-monitor,monitor,controlled,synthetic-monitor,1,True,True,not_required,,0,0,0,0,needs_review,
+run-00004,synthetic-futures,futures,controlled,synthetic-futures,1,True,True,not_required,1.0,4,4,0,0,needs_review,
+run-00005,synthetic-episode,report,controlled,synthetic-episode,1,True,True,not_required,1.0,4,4,2,2,needs_review,

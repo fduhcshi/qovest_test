@@ -1,0 +1,212 @@
+[
+  {
+    "case_id": "monitor-01",
+    "metric": "alert_precision",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 2,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-01",
+    "metric": "alert_recall",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 2,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-02",
+    "metric": "alert_precision",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 2,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-02",
+    "metric": "alert_recall",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 2,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-03",
+    "metric": "alert_precision",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 1,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-03",
+    "metric": "alert_recall",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 1,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-04",
+    "metric": "alert_precision",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 1,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-04",
+    "metric": "alert_recall",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 1,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-05",
+    "metric": "alert_precision",
+    "value": null,
+    "details": [
+      {
+        "precision": null,
+        "recall": null,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-05",
+    "metric": "alert_recall",
+    "value": null,
+    "details": [
+      {
+        "precision": null,
+        "recall": null,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-06",
+    "metric": "alert_precision",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 2,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-06",
+    "metric": "alert_recall",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 2,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-07",
+    "metric": "alert_precision",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 1,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  {
+    "case_id": "monitor-07",
+    "metric": "alert_recall",
+    "value": 1.0,
+    "details": [
+      {
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 1,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "duplicates": 0
+      }
+    ]
+  }
+]

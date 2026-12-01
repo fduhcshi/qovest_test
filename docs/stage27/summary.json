@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-12T07:55:33.402310+00:00",
+  "original_planned_cases": 40,
+  "completed_cases": 27,
+  "source_attempts": 46,
+  "data_modes": {
+    "controlled": 22,
+    "live": 5
+  },
+  "business_turns": 61,
+  "numeric_targets_original": 174,
+  "original_counts": {
+    "unknown": 40,
+    "correct": 116,
+    "incorrect": 18
+  },
+  "calibrated_counts": {
+    "unknown": 40,
+    "correct": 128,
+    "incorrect": 6
+  },
+  "audited_counts": {
+    "unknown": 32,
+    "correct": 120,
+    "excluded_protocol_ambiguity": 20,
+    "incorrect": 2
+  },
+  "rule_false_positives_resolved": 12,
+  "visible_tool_presentations": 807,
+  "visible_tool_unique_keys": 807,
+  "tool_types": 50,
+  "artifact_case_statuses": {
+    "retrieved": 7,
+    "not_required": 14,
+    "missing": 2,
+    "partial": 4
+  },
+  "backtest_base_statuses": {
+    "verified": 3,
+    "mismatch": 1,
+    "insufficient_delivery": 3
+  },
+  "external_llm_calls": 0,
+  "new_platform_tasks": 0,
+  "cohort": "selected_completed_cases_not_random_sample",
+  "semantic_review": "targeted_AI_assisted_inspection_not_independent_blinded_human_review",
+  "protocol_exclusion": "all four forecast targets at T5 in all five conditions, not selected by correctness"
+}

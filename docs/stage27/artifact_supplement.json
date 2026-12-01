@@ -1,0 +1,8 @@
+{
+  "case_id": "report-01",
+  "channel": "retrieved_markdown_not_business_chat",
+  "n_evaluated": 4,
+  "n_expected": 4,
+  "correct": 4,
+  "not_merged_into_business_turn_denominator": true
+}

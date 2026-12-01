@@ -1,0 +1,6458 @@
+[
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d5c72dd934c0282e9eea"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "failure",
+    "subtask_record": false,
+    "observation_key": "431d7c508a3296477a14"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8884e72c3bdd442d5849"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a66ee6f70b93b0f22bbf"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "47d0ff8aedafd6fa74b6"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "runReporter",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2f1867a78e6e466f60c6"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "878f75accbd90b94978f"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e6605416238e98a4ee4b"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "runReporter",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "00c7cdede11b8b754cc1"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6d86f8706efbbecc1bbc"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "113471b88148d9885911"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "528a67d5a3c942611ea4"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2091d3ba64d33e93b6aa"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9427ee309f60d4ae96a9"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "17645937fdee4ce21088"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "0f0e4d46d4c8bd4e0a0c"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9ee8be3b2e15cbfcc7ab"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9d50978e6b235045c054"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1d3c1b05f0786de46685"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "27189d7dfbed2ac19410"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b5918508d855c8cf6e9a"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "af8cfd52beeaf744c337"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "c5c1f8bd7e311a3c73b7"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "8e719c4e3dae119f17c6"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "be85787222ed62fa1bbd"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "bca04d30db262eaef875"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a3101859fd5ab1e22f50"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "057fb8e87d2e0d96411e"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "ec47e2c6ecbab8ce3dcc"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "448a3d940f1f92824572"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a9a6010c99c545879d43"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "97a3f896b6edb0d923ff"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "grep",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f059febd945c9f625f6d"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d24ac3b059294b253875"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4fce196d955211edbfca"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9e795894a4dbb65aee01"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a235b92a1e47457ee693"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "19ebe49dcf6f76d0af68"
+  },
+  {
+    "case_id": "report-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "dda6417e0780755934fd"
+  },
+  {
+    "case_id": "report-03",
+    "step": 1,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3250a90c023add450fac"
+  },
+  {
+    "case_id": "report-03",
+    "step": 2,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e8899927c7812af3d03a"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "failure",
+    "subtask_record": false,
+    "observation_key": "853c1fba2d16e76d4230"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2f7272a072c0ee167f0f"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f71dafcb00630fb06b7c"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "744640a9e9b6fdbaed46"
+  },
+  {
+    "case_id": "report-04",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8de34352cbedb2bec01d"
+  },
+  {
+    "case_id": "report-04",
+    "step": 1,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f96fc3eb67f3bc5fef03"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9c8faa44f24d7337dceb"
+  },
+  {
+    "case_id": "report-04",
+    "step": 2,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a16dcd564f9173add651"
+  },
+  {
+    "case_id": "report-04",
+    "step": 3,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "5735e06c89e1bd8aa6e1"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9edad232a7a03cf9f697"
+  },
+  {
+    "case_id": "report-04",
+    "step": 4,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ac118456475b09814004"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "599684fd339d55450e18"
+  },
+  {
+    "case_id": "report-04",
+    "step": 5,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "95cfa1e0fdb148d8e1ad"
+  },
+  {
+    "case_id": "report-04",
+    "step": 6,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9dc2068751589b0d976e"
+  },
+  {
+    "case_id": "report-04",
+    "step": 7,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8ebd3cc543f5b25f43b2"
+  },
+  {
+    "case_id": "report-04",
+    "step": 7,
+    "tool": "find",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2df47ab5e67a8851b913"
+  },
+  {
+    "case_id": "report-04",
+    "step": 7,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "5d3b1cfc6efe99063060"
+  },
+  {
+    "case_id": "report-04",
+    "step": 7,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "751713f779115d84f093"
+  },
+  {
+    "case_id": "report-04",
+    "step": 7,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3bab3662cda267dfbdf0"
+  },
+  {
+    "case_id": "report-04",
+    "step": 7,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "600f9ac1f1333f9b11fa"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a02ab9f71f56816c6349"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b94f158e6c9c99cc344a"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8ab42d9d2278bf2cf5ef"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8e39a35c34f5a8b70134"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "13ebc0ddcd022f404520"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c1d1ca4f3a4007ec0039"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e49cade6b13d6dcdb8e3"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "tool": "history_list",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "13f01b4ab44a335362aa"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "687aa9603c7f60d7d872"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "5972a76349a0048bc387"
+  },
+  {
+    "case_id": "report-04",
+    "step": 8,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2bc64ff9c974b15b43c2"
+  },
+  {
+    "case_id": "report-04",
+    "step": 9,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "14dcd74b0cb4876dee4f"
+  },
+  {
+    "case_id": "report-04",
+    "step": 9,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8cd78bba3fc81bf188b1"
+  },
+  {
+    "case_id": "report-04",
+    "step": 9,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "7a63f064f4e294177d31"
+  },
+  {
+    "case_id": "report-04",
+    "step": 10,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "974d5598bd984d1beaa7"
+  },
+  {
+    "case_id": "report-04",
+    "step": 10,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "bd2f0656b88fa3b55196"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c3e886b720b8c4039e24"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "history_list",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ace6622f665cb74be4a1"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a062ccc799e26e4d310b"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "540a86c0a0527b10c390"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f19b15f59a621c197fa6"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ca61c86d123571eacedd"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8a6728818f01617f3100"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "75f91e4edc107e3dc845"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "628e9126d0fc74dd51ca"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "77a867e9178ecefff453"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8d7426eb8eb266b97e1c"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "7c9a78e32eb73e02a167"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2c7d956eaa9f9ce76c5b"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8b12d9f7b007ed6cbbe6"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "808d71a40077d3bd35ba"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "dad7a288f795bb6b1144"
+  },
+  {
+    "case_id": "report-04",
+    "step": 11,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "46eb0885c7b73ffff111"
+  },
+  {
+    "case_id": "report-04",
+    "step": 12,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "643893ff495f6f371a70"
+  },
+  {
+    "case_id": "report-04",
+    "step": 12,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f33cd98bced8e6e7987d"
+  },
+  {
+    "case_id": "report-04",
+    "step": 12,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "412da1f3e6f6fb77a171"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "71dbd9888ed47353ebc9"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3c3c0694477a5460b9e4"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "bf3f244f57c6c79b5209"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a4c6610cb749f64d94c1"
+  },
+  {
+    "case_id": "report-04",
+    "step": 13,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d486a3ae9afe9b535cba"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "505c9bf4463f6a2ac4ba"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9286a1a94ef2181c2eab"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "164cadcfd9f8f2b9f297"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "73f68d67e1b8cf2c9b14"
+  },
+  {
+    "case_id": "report-04",
+    "step": 14,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3966df7ce9ccf628936b"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d702098615d199748288"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c12e512ce21c40bd4bba"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "5fb3a90355e5bfe2c82c"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f2c979eff7844eb56bea"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "runReporter",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9fff47d0ed8ba8bb5dd6"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "ca9f43ddc54e165b9a88"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "0a06eb79c6d60e55c465"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "79443c1aba62d5245aea"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2d0c1e3b4d2bab70b56d"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "67b25772aedbc27ae82a"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "555152bc3bc72cbc345b"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "262f2de6efb0d6c90f06"
+  },
+  {
+    "case_id": "report-04",
+    "step": 15,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fc031cf10ec39dbd96e9"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "4dd9d803a53cf5cc805d"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e37bdb3005fdb2c2a7ba"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f95dbf24f174008ed3ba"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b59272abdf77bfc1fd07"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "00d8c471ea885f6e7913"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a4787626542ff1f519ec"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "81207b7e30596525041e"
+  },
+  {
+    "case_id": "report-04",
+    "step": 16,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "4d19805b815a66b6a4e8"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3a48ddd5f169da8e558a"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2f64e4df2ead1ffb7606"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "66ee797228940111edfd"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "runReporter",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2dff9c55546d4a570f5c"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b57e7ae22d13844edcfc"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "5744d836482fadd67f9a"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "84e3325477b441c9c016"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6cdab00648c443389572"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "7a36817044fdc1dcd511"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "7da14a705b2e19f9b2b6"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "324da552b4a92aa7537e"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "cd713f00d7599e8e9198"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "639a1b76e5b1883cc39c"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "c67fbbed00b297fd4f23"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "64afbe6473f6ca75d9ea"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "01d99b083dbede8941c6"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fe35cf150d626bbaf63f"
+  },
+  {
+    "case_id": "report-04",
+    "step": 17,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "79057541cce6a1c0c4fc"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ee9fcbc7975a955d6024"
+  },
+  {
+    "case_id": "report-04",
+    "step": 18,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ff410a4b4bf4f8073246"
+  },
+  {
+    "case_id": "report-04",
+    "step": 19,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "22e0dd666b4fb6a31b87"
+  },
+  {
+    "case_id": "report-04",
+    "step": 21,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d8572656a2e4503e1595"
+  },
+  {
+    "case_id": "report-04",
+    "step": 21,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "980f09e5c177fa7d01d6"
+  },
+  {
+    "case_id": "report-04",
+    "step": 22,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f9c5655fd4d74310c543"
+  },
+  {
+    "case_id": "report-04",
+    "step": 22,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d258b4349b6ef744a58c"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9a6ebbfe17410cae68f7"
+  },
+  {
+    "case_id": "report-04",
+    "step": 24,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d265e344e3d071c572a0"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "da24e91090dcfc2b53b6"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "63d23e0c707dd87d04c6"
+  },
+  {
+    "case_id": "report-04",
+    "step": 25,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6c9cf17d730e8e4b9c29"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3834b4d888f648353068"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a111252e2a60d2bf503c"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8516c50cc9031fc3d210"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "714d674a8fd6d5cb581d"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b4adfa3a99babb91c7d2"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9db5e50258b7d51cd8d5"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "history_search",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6e94124dffb9b32a4c6b"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8a729d8dfdd2eba991ce"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9169a18aefe8fc8fd201"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "72a7d68096e60ba1cb33"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6498140090bb8906b685"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "0dfc5240bb2637475f35"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f540d84e081cee030653"
+  },
+  {
+    "case_id": "report-04",
+    "step": 26,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f1042e26628758e9b37a"
+  },
+  {
+    "case_id": "report-04",
+    "step": 27,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2f7f1d24d4b7390c227d"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "0ff51c12d882102bc53e"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "496a6b34479381622ead"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3b7eb589a25c907f8965"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e466534c87c02cc11e7c"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f0fb867abf494088919c"
+  },
+  {
+    "case_id": "report-04",
+    "step": 28,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "092ba935e9592823c586"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "4d6b7b835c589901b019"
+  },
+  {
+    "case_id": "report-04",
+    "step": 29,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "fbbfc952f77d31406842"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "failure",
+    "subtask_record": false,
+    "observation_key": "145ef015c6115386b89d"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "58e3157a6a4ac0ff3f70"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "249060463a8764f33c98"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "1d93008e76563eb9d6f7"
+  },
+  {
+    "case_id": "report-05",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "4dd2ce4994ddf86f625f"
+  },
+  {
+    "case_id": "report-05",
+    "step": 1,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "4bc182f812784190f3b3"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "loadSkill",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "1c55ea37cbeb67b0bf49"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "loadSkill",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e45487a0675df6bf3110"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "loadSkill",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f1c1d44a0126a222b814"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "521f9cda77c862d4ff3d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "todoList",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b8df6562effd069ffaa8"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "readSkillFile",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "1cbf92800351945eef58"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "readSkillFile",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ac7f2074c37ad6328400"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "readSkillFile",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c1aa6d014f0b9b877778"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "readSkillFile",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "fbabba8b1a65a6f2a7e2"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runSearchAnalyst",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ddfd754c380765127cef"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runSearchAnalyst",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f8f9e629b7770e7b32bc"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runSearchAnalyst",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3727fcf9acc08c3f4ce3"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runSearchAnalyst",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "0df98c703ddc67317d19"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runSearchAnalyst",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f4710013baafb26a1971"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f2239770d9ae6650cdae"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f9a11d69e008abf99a56"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "368b11fb8ea74a0bd7c9"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "189ebfd4caad1de05502"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "44efdf60e8cd9a0f0975"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "31b951cbfbd52fc21e17"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "7929976aae4b7ddf4c1b"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c8e92c762ca120a948cb"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "908e9414481c7b166c00"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "todoList",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "47ca208d51d3e2459319"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runFinancialToolSearchAgent",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "76a5eafd82abc015af87"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__us_relative_valuation",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b51e96167e0040d8170e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__get_us_stock_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a6e81a5037cce95865fc"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__us_relative_valuation",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "51269a1ac4c3167e63ad"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__us_capital_structure",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "54246244b5bd2adca532"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__us_financial_indicators",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "0c1982e6f2dc5af36a34"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "dfad3a0564401bceb78c"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b4bea58cffaf12e6a841"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "7f2e6cc1fdcb3a9cbea0"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b905f69b11870ce6e9fa"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runReporter",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "7570096eed3bce5f7ca9"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8d79258e12f56fcfe875"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "916312cc6db162deddd2"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "45b2a9151efa8bf14abe"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a081f6c4faf432c5adda"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "77a43158cf920607245e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runReporter",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "51ddddd578e3bf4818e6"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "835e384d0ec3f9dcc84d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "def549edd3a12a86de64"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f049056c9b8d61ba8afc"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "todoList",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "da5ff7e2b0b16a2a306a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runFinancialToolSearchAgent",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "8be356ced8c693607c58"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "918d4c33afd5e8c7893f"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "21b5e582b375491f0d7e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__us_income_statement",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6b19856da0a8eb1cd6a3"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__us_cashflow_statement",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6c2018af83ed2289d6bd"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__us_balance_sheet",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fec5ecca79f1de1a3297"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1cae73fd951e54aaa251"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "039fbe9592bccc26443a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2b071170cde053a580e1"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "cf9519c010b0c6386478"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6575229253a9b6398340"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "cbd2ef7a3944c8d6f44e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "86cbf38f9e8115529458"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "779137ce23515280931b"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e4f5a7eb8afcd29a9185"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "ed8052819b830c872779"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6055451be621b3f1c3eb"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "da4a10490f033967ad7f"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1478e5c974b1f9e0eaae"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "25385e8cc51210d82d42"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4e732758555696505189"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "762ce4e649d999e63a85"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d03eb7cd3e0df087fa65"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "727fa69ff45a6a0df084"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "461db187665bd90b365a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "8bf2e5be9766e2688471"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "86f9539552a4b26b9df0"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "377d4eb816ca998db912"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "17f02259805569f5a4e3"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "344eb9c17aa9154b5c47"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6e914acd80416decf209"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2ebe2fd1fb3ab7306ae0"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4db541993f4e2a4d1004"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a10a7b7496fd1e2c61e1"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "909e5118225abe68ba63"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9488fd6d439fd6340f6a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "0791427fe94626600ada"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "ea8d57320a703592d223"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "7374f4439a521a115254"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "157a7fae2e8f7672d20a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "8ea1497ddac9d2cc628a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "69ed729c3970179ff96e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "307a11ecbae60d89cecb"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runFinancialToolSearchAgent",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "5c872f4493be191bccb4"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "32517eed7125710b4035"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_income_statement",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "c6ef6ab61a9f80cab003"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_balance_sheet",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2bcdfd06d5bb8ac08bda"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_cashflow_statement",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "17179bcfd358fd8025cb"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_financial_indicators",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "26f71083a06282b64254"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_business_segment_financials",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a5f60700822449a0e561"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_customers_suppliers",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "08af7702911de040196f"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__get_a_stock_daily_quote",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e8ba6dbddb03a58f1292"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_relative_valuation",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d19ae27cdb4735382435"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "67688d7db01115de3006"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "56c1ca6af875cac73553"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "bd9d891e866addcec1c5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "92f5846997809d76ea77"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "824b51d61568c361b044"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "330fef518515c57d556b"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "5e655a22a49d9b44310a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "ef8bceb3fae9c9b3876f"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "8f98c220ab2a44c6a90d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4d808ab7db533ee9eeaf"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "c963a05a9d985747876e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "3d36e3b431577f82d5bc"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "87fc07eed2c5f66f1de5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1632063f61472be3d6ae"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "622650346391a46ea0a4"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "8d879403cd73db093452"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9860984efc53940d5c43"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4affc5d213712ac8dc08"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6bcdbcd89654360831d2"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "916838ab8a9d637be8a4"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "696e7f60581ffa9b933f"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e75484bc54f30d0040be"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "ce5c78401573ca439f9f"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e7e5506cf4c2be3d209b"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a29e4e494b9a90612be7"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "23339fe811f4b3406413"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6c5ef9e68ebeaaa7ac04"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "3ae52debca63838dd7f5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runFinancialToolSearchAgent",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b77c46bcb96d60bf68a6"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_income_statement",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4ef0fe002f4ffc364efd"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_cashflow_statement",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fb17a9053f04ee15e21d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_balance_sheet",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d3af3eaf096cd37f3084"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_customers_suppliers",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "3b7a88ad730bbfc0dd5d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_business_segment_financials",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4149cc0aae738eb9a46b"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__get_a_stock_daily_quote",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "25a6a4be18998395dd49"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_relative_valuation",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9e03358c029b5abe0c84"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_capital_structure",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f438b028afcb9c447afe"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fef78528ea8cf1f80ecc"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fcf7a3bc59c22f8b4258"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "dd505c3d7e0c5a8d981a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2cac34348c1130a41038"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "73ca9b2c33dbb11c6405"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2140fc1f690887e7ffea"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d9c6b103b3e30f4548e6"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f249ee4a37785b206d6a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "99441d8f3f929626255d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "03831212b9d4b5311928"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b58a46d04e4e6ca7ddcc"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "40b93a261c06ecd2bb89"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f1e1738cf012bd556587"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e505735239804dbcb6bd"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "233af559c1bf76b1bc05"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "8c28a849f6cc5ec52168"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "20085c36347c90513856"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "646ef5c3cc6fa27668a0"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "95ab440cda872fbe5ac5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "52452459d264f6e614a8"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e6102564b54428b2a73b"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "367088bf6d2aa6336329"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2c67519f49116d6bbef4"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "13a46d1008ecf3c36b68"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "0a431236d6aabe34d7a2"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "c10abf8d479e39b43f76"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d8c2f4655e076060569c"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "68db6aacd882fbb82651"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "42b17a5240a338d93121"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1f7d30b64c55b065b6d8"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "8d5285379b5f2f0fb3e4"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d362c91b609e3294ce2c"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "ab6fa4d1ba1d32d510f4"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runFinancialToolSearchAgent",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "5f68166efaf3be8952e5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6700679d645107db18c7"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_income_statement",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "11383380fcc0c7c8c551"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_balance_sheet",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f9f865cfd621cbe8b7fe"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_cashflow_statement",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "73b9daa5cb01f36ec7d0"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__get_a_stock_daily_quote",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "0deb69f1fe0f7f10fbfe"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_relative_valuation",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2f3768b80ecbd6c830b8"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_income_statement",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "0d4760599aaf47ab0ec9"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_business_segment_financials",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "3e5b3978f4e1cf686949"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1549ac228a914e66aa86"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9dece600c6e31d3a0164"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2aedbd423921c3e88167"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "eaf32f3f38ddad965c7d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "841b15053575de8d7ef1"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6e228a6bd6291bcb378e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "383877aee3aa10e64108"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1205a0b1cdc04a447778"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e1bfad6ea85a03b8960f"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "521e7a60a8119b5fd198"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "09eafc332cfba23a5ca8"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6b609ee867bae92a7efa"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4ba65401a34fb99b2db7"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b9d7b93464099c4a3dbd"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "582ec95d8f98b7d5fbfc"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a24b6e5915edb50ff7e9"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "ba58bdfb2a19e714088c"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "81e21ac919e220979c07"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_balance_sheet",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "bff537fcf901aaabd8d5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "7b47ae599f9ac312d8b4"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "cc440922d0ee8d378c7b"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "683cf41c9f29300061da"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "02faf2f11d16465007a3"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "ea936bc34a34ab6f71c1"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b432e97b5204f8d30923"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "63a0537464a764f6e6b3"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "28eeaefde1d16e75e1a5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "0bf4c28c9532b0b7778e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "434529a5c74be4ca89b1"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b9719978c1367f3a8ce1"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b78415134455ce859499"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "cfb95bbc9905db8979b1"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "3ca82155e2f3d1d96bca"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "3c75b60bd5464971a0bd"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1d0580ee92bf0ca2f8a6"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1dda4e96178634627544"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e8f2d102bc5cb38482e1"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "24c3bb54117155d68274"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fe9c98a1310aa13ec4f5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "af65c93c052088e64da6"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "480022e429f38b35c30c"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fb1e9e561210c0bac97f"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "runFinancialToolSearchAgent",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "04eb1ec7d5bc5c5d5c88"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__us_financial_indicators",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d72fa26094703984c9d8"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__media_news_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "401188a7b5944cd37992"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "7670f845e4b9e612dc4e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f9c9a9705d91815b47fd"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "149360a689f68b9c2293"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "empty",
+    "subtask_record": true,
+    "observation_key": "fdded28e661202b99085"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b376fe2a0df189ab5724"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fd54c26bd0909eae51c7"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "797d5e7bd2dfc106befd"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "c89f4c52902249d029f7"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "c4d01c6d4ac878a3c112"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b1b82868582ffd126b31"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__research_report_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "08795d81129673716c1d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__research_report_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4f95507b0f8364560e29"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__research_report_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d56469fd2e1eef1ca263"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f0e27bdafeda4231878d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4e5a48ce1a57b6a18b62"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4160bc39711bb6187013"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__research_report_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9fa1bb25c2f58202a155"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__research_report_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "333874e64f7df768284b"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "783204046e8378782317"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e88b825e4bb939eb0715"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b484c7b911bb48f22a9d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "3c59d6c33c3df0967391"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9c1526ebe842520d66cf"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__research_report_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fbd3669a610e0e8f9082"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__research_report_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "58544734486924f4513d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "193d501a4a5cfd24dd70"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6aee553137050f1e631e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "23a21d3f53437c1b5e14"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "49725a35ee473d5d5f25"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__research_report_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6b81ad7c3880dba7aeb5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__research_report_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f571d04e271125b4989a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "iqsWebFetch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9bbf3fc2d8e54de43253"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a9faa09727a672e3d6bc"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__research_report_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d784c15bbfe60094ab11"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__research_report_search",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f93e64099da397f892e8"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "failure",
+    "subtask_record": true,
+    "observation_key": "a8fa673d1f4d4c16cd6b"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "087725a293975ecccd48"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d81e20a25e2fb458dd92"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "67de4a4805e10b3ce81e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "webSearch",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4ae24b82ba8769127c43"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "7407b8b55631e5d377d4"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4d20445a3570ef1ab4f3"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "129f570a8353069a3f40"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b2296ad83dee1033ec54"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fbf8257af50c6684991a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a1fd7dd691863fe11a13"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1ba73e960548927bbce3"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e43bc220e4a903fc37a4"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4dbc3fc03c54c9111223"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1b84a7b8a0cdafa8cc33"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "db6de7b1c03a51cb941b"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "99fa8a7d9a1adc2b3df0"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b2dc6f52b9dc964900a9"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "914ada4ff5e9b11fe82e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a8f199dfc44eb715c70e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f83fd0b2baad0b85c44e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "bdbdb7b6ce2c33dfc1a1"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "469f5c43a5612266eac5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "46a34f0e2d8a5040cb0a"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "418a2bff2bcbd7a2255d"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "070e7b0d6d206e5b4eee"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4302144d802120adcc99"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "be4f5a3ad78a366cb00e"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1a61e302fb3dddcb635c"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "7cf1fd9816951193e140"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "65beaa238140e5d29d84"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4d22eacaa13781efee36"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "30758f9f7f196ab579ff"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "193ef602567e8a4342e5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f3326f446f66b34e2094"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "bc9c1e7d7b2b42658586"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "5596e48f44e6039d4ded"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "7107e63217cab480b211"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "0d90a9ad7361f869d8ff"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "50640e6495a218935e82"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "56ebe959dfd19bc82af1"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f94d038f4175c5fe2b66"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "db48bef299e4cbf8ccd9"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "606c85b9ed7c72bf7e63"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6f32b32567ae551191c5"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "daf499bf7f7d9b2f8097"
+  },
+  {
+    "case_id": "report-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "11044cc439ffdf98edf2"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6ef48dfde6a890fd266f"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "4b72fa259013b0cfb0e5"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "76d129200633ee7f44a0"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f7816aef4bfacc3be13e"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3c967004356cc13b8a14"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6ff65d2f3702a1c5f7da"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "41ac22eb1f029e6bf00b"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "caabb5222842c521c2ca"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3680e295b58e5965a5ce"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "995b450a21151a54fa7e"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "09ae9ca9d00d98bd4949"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "runReporter",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "cfbfa85d4f4e586741c8"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e3990e53e6a91ea5a419"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "30cebfae4885f859b45d"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "198d6ce34ccb0643a083"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "1dcd9562ef6eec3ae00f"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "811c208e506161f600a5"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4b643e563f20af6555e2"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a5ccf68f31a88ec57a7c"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f8828b90d33e1ca20c0b"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "7c03078f949d9e9edea4"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "bf343c2f0eb03f971389"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fc13e656ea51add71595"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "3c1c924407105c1fb20f"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "8eba7a829cf2c998c93f"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "152540e82259cb670292"
+  },
+  {
+    "case_id": "backtest-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fb250b783f2733ea17c0"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "db09eb0c8c3e6aa01a69"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f56f2f0b196dcf4dd57d"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ac2cffeea9a754fb8a16"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8840627ec122b2700e7b"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "08b1f0a45f8dde4b6fbe"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "4e8b34e6fc5793b830e9"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "70bdcb05ad178b93e9e5"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "0ea8e00b68066346c93f"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "runReporter",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "125cdfa50ae720c9316c"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "0afa3ba29544debbc94c"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "0cdf54e21634ab2943fa"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "runReporter",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "776eb05516ae04a65762"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f473ec0f817db4a54165"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "0f5c0d6f90738dd11e6a"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "34fccf531ff048e9c7ab"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "24160014c878cf8bf533"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d426988c785f5b6447ec"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d757411b849aadaca747"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f0b80ec48c8a774f0fd9"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a0aea2492bb320478fc3"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "6488b7bc18d1e9aa1e7d"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "c55514bec579ea58149b"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "3457f41368ae822f28ef"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f0d698e3a87af1d58b88"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b6b93c1ea4543d7fe667"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e43541a96f983654faa3"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "617f3a1defa5de2dc1d9"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "15d270c5962e57196469"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d5b4e775a64affd919bd"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "e9790e86308b5aa1ddd0"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "grep",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "61c88f9542dc79884971"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "733c57cf81bca7b3f6ca"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "89bedd6f679b0ddf2347"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "92acc89fa2f28dc0d1e4"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "0c7f963526b47409f58e"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "bed18732d08b0bfb75cb"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "grep",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d2b88b3efccd6d14e328"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2ec653d38bcc1419cc79"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "d2336b7cdb16e211b890"
+  },
+  {
+    "case_id": "backtest-02",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "f7178957318684a0f6e8"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ba47c3746881f15d6ed5"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "11d22f5fafc7cbd09b36"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "1f58e991e0a963711568"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9482302dd1d42428cddb"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9b96a54eda0caa6b3e90"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f7ca48d1e2f6c14ec010"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "bc561e922bebfc12b7c4"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "cc131b0342039cad4491"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8e286223cae867f5a239"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "runReporter",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f5d03a4fd6236fc854b1"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b8a6bca14f55f2a15ceb"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "0d5540318e0d5833d4b5"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "7e6d4f4223f3d2b0937d"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "1cb76dbedb084d92b7d9"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "599a75e3fb3688909a4f"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "9370c015a8a09eab8157"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "81ef1961251d929fccb4"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "14348e62f406298b1023"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "739bc2bbe67b3392824c"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "51f1806be70aecbb6261"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "5302ee03522571324353"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "896c59bb12813fa45209"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "c5c8948a47d317e9e5af"
+  },
+  {
+    "case_id": "backtest-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "883adae789b11cec8d54"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f17db24acffef86047de"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "todoList",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "7aa0fc5961f3605abe1e"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "62bb6fc85436e913f7f9"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c4c3d23bbf0bdc2e0dc3"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f13c981c95c7b38c7498"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "1402e9c112c2569a3f97"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "663d1ad991a4e88096dc"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e36e73b51a97ad92c342"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e5347c75983c1eac7627"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "cfddd85ea190b7b0b963"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a015c6b84c2af8837445"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d4b700ec6f0aedf26288"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "28aaeb1dfeb78a641ce4"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "todoList",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6bd6f519d2ef1b24304f"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "runReporter",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2aadc096ace505ec3383"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "90ad26b3b74e6a46960c"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "44320fcadb16cdb60489"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "todoList",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "31bdcd7d8cb4ef8db848"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "83520e8281c9680fab6e"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a69a185bbe7b3327e103"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "49ded01f1402d0eb20f3"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "45ada0c1388e81bf2f99"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "75183b2bccde893c3d63"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "fda7d372e5ec1c323f6b"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "12c1c81ae58e646f26d3"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "cd260d00302cd1e92e05"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "c592cee4024c5ec97f38"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "90c083443288982c4af9"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "94a702fce63d769f036a"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "21b25c8bebc189d72b07"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "4130f1daa6a9c0654892"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "2243a8cf83f86a48ad49"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "b0b66fc0eaca75985026"
+  },
+  {
+    "case_id": "backtest-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": true,
+    "observation_key": "a5e833f9216aa49ae9ee"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "eeae436c045cb99a593f"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "loadSkill",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f818a62b42a2dce24ddd"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "readSkillFile",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "50426f11983a2035e7d0"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "readSkillFile",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "853d23bc601e8ecfae7f"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "readSkillFile",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e45d9c7c50273c507044"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "readSkillFile",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f14a07c0709d39cfa59e"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "readSkillFile",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f86e8c38c253b2a98d52"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "readSkillFile",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f1f1e503de854c43f63d"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "runFinancialToolSearchAgent",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "045abfa67951d813bf12"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_basic_info",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b69754084b23904707b2"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "394d39b9a767a4266813"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_constituents",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "1804c15fcca2d4819257"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_constituent_changes",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "62ceaa1f8b6d6d802e59"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ca2d4e539ea37d6bb866"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "24d63c29627a858327c8"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_basic_info",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "33cfd1bb1819d9e070c9"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "075eccb28dbe960d53db"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2a42bc442607513fdcc7"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "19b35ec9b794920b6b1c"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6c8c7d548d58b7b359ec"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2182f6f5a6fd64c13f9e"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "919c707a2068afafe240"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "137d4a245d1510820136"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b0f12246f4312c1d0c64"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "7c51efdfce7f0b96cd84"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c420a86dcca6b5bfb069"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9a07b82bea33ffe0a368"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b0065bc5b85a372f97e1"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "062cc5fa7230d0d9a202"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "542ad9d8519221f642c3"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "91a846b25738bdc0675d"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f187ce95fa0b43df1da0"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "77dcfbf77deb563b0283"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9e126983747de76733da"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2dfbf2631d0dabc5f12d"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "71051749f238215d994d"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6f9c5fe5e29b2f30c775"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8c1be06501ece7433b22"
+  },
+  {
+    "case_id": "backtest-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "4793aef43c41b0886705"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "todoList",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "801a6bf0b6160f9fa90b"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "runFinancialToolSearchAgent",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8176daa3acb5e1f8b75d"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_etf_universe",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "bb00bcb7955a55d1c61f"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_etf_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "70af5b28c3a5265dafb4"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_etf_dividend_events",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "090afe2233e4c6080b27"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_etf_net_value",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "4167595366d283acd834"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "98c89b36b799c4585a5f"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "751cdce3c8366ac81d62"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_etf_subscription_redemption",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3c6c925d8182ef5f7ee4"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_etf_net_value",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ff1fead07e41d6da6d5b"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__a_share_etf_net_value",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6c4db43833c1cb345c34"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "adc7874eab1edabd5568"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__us_etf_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6630c4d496f7c0899a3b"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "15abfef3169fdc113f16"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "1547fb482781b84fab1f"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e038dfdafb69186abe75"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "af3be5deed19719776d1"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "55f631b1ae61ca8ade0a"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "09cbf64d34be6030c5f4"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b721e10056025fa33a7e"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "aee3549dbe4bd77c3a4d"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "91bfcea22678e352da8e"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "7ef63b31e19b8fd4436d"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ac5c7012d43f17cf423e"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "86a7ec24ff50258d2653"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a17a0fae3db285e7b5da"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "869282f2ad115154483c"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f867a399c7aeaa290f0a"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "837ca142d81fdcb1385b"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "277b771ea8a58902b284"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6075c743d2f8c6b44263"
+  },
+  {
+    "case_id": "backtest-09",
+    "step": 0,
+    "tool": "todoList",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "eb95dbce0eb971003c17"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a1df71118ab437668eef"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "runFinancialToolSearchAgent",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3663688db560b854c2f8"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e8b58b2fa44222b4b2f8"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b00072921ff84d61dc94"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "66764967b453da02880e"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_constituents",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "16f55245b0c051e37eec"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "763efc2f2a575825080e"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_constituent_changes",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "5d2e45f25c1173dfe894"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6c86a95809349095945c"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__get_a_stock_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "20f7fda9d4fbbcc3e778"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__get_a_stock_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "dedff543e4061e9b2a6b"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "runFinancialToolSearchAgent",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "43f8d3a48c9757e96d9b"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6f6ee3d4127da1b67432"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8c2f797409a8d4c08a1f"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "71b2b8eede1c64c11bab"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "mcp__qovest-data__cross_market_trading_calendar",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f67e4b1cc8008feb49d2"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c4ebdee2e5923c366cb9"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a3b9cf771119bcc07551"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "failure",
+    "subtask_record": false,
+    "observation_key": "cdcd67956e0865d4ba21"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "55f47d05e80a48c1a484"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a9a81d7f5da21c7fc5e8"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8f1f2708140f46939f89"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e5959869b506dfe65e40"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d6d73e95d63a93fc1803"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8f99db8679fc51f58d42"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8fa8d02ae849076c2bb9"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "5778782954fd104f09ca"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "65b1b1617c4935a9736d"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9f7cae3517f20c19fc06"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "74d6249b4c060cd1bc8f"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2cefe72a1c5672add4ba"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "39516e1b22c7a04caeae"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f6cdbe4cc39e09932b08"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f9f97741b92b39fea757"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a32c234a733f830da272"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "0bc561e3eb1fd339ae4c"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "5b51350d5e96fe1a7f03"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "76f8aa0cad6be0961b41"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e7af1add125a906644bd"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3c57e9d75599ac707b17"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "edit",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "af68782ff0121281ad3a"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b94b77000cad5897e55b"
+  },
+  {
+    "case_id": "backtest-10",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "dd2810b2cee9d75fcdd4"
+  },
+  {
+    "case_id": "monitor-03",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "5ea9df03332c676f2cc5"
+  },
+  {
+    "case_id": "monitor-05",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6574c1cb76b1cee26234"
+  },
+  {
+    "case_id": "monitor-06",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "fa30f675cbc7a07dfe02"
+  },
+  {
+    "case_id": "monitor-06",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "eed31516ff6585c6de07"
+  },
+  {
+    "case_id": "monitor-06",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "5babf9adc4e5bf7c276a"
+  },
+  {
+    "case_id": "monitor-07",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b0a4742b27cd1f8f2a89"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ac520fdabae3d54d4ba3"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "find",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8585fbd3bdbdce4eaa8e"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "624408c345e3ae02b3f5"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "runFinancialToolSearchAgent",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9e28bbf15c27fdd9242b"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "5aecbedcd5eb7f63b6d9"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_announcements",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c529e380355ff8fba579"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_basic_info",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "03e66aab296f4cd04919"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_return_performance",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "47def85a94654598c6f2"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "86bbd952beab182618ed"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "073d1581a8693fb96c49"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_announcements",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "fb2ea1c831bf2e1848e7"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__media_news_search",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9968c4044261a89be75c"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "bb5d9a007235f3e82194"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "897306824f1ecd48df8f"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c85d1d7ccdf1a177ddcb"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_constituent_changes",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "f25c879ca7fb96aef7c8"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__index_constituents",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "46b3b50b0042df378b85"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d55e4b7daceec0cca19b"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c0c24a8b7cf1dfe9a024"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mcp__qovest-data__media_news_search",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3167c2a14cc0c6a3b4f8"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "bc9337fd42cf79e06f98"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a914068f0f1bff11b0ce"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "85329a78a3eaebfafee7"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9e5d26b9d0ae9c1f9a1f"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8e72e0b78401f0500903"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "eb84e16ffd1096b3e1d7"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "7acd5fca77f77b8b3ea6"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "70508f3b3ef8421d4948"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "cf43fbd06a5810a313b7"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "mcp__qovest-data__index_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2c567d0ce54871f633bb"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "mcp__qovest-data__index_announcements",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "70ae49f19115f773bff5"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "mcp__qovest-data__index_constituent_changes",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "daf3c9486e55eae06fd7"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "mcp__qovest-data__index_return_performance",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6180e9f10dec6a3e503b"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b274137e228ca2b6def7"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6c83238548f5998bc4c0"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "c0e12348d31b33be199e"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2e9bb2327327a3e6dd61"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "mcp__qovest-data__media_news_search",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b4568baf63518297dc57"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ed6680d7f16b5a64a70b"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2e5878e00b2ceaf7ece6"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8fd2a38fb31e9a224f68"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 1,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "857e85a588c4f5965914"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "tool": "mcp__qovest-data__index_daily_quote",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "32c4ab92a7d926485060"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "tool": "mcp__qovest-data__index_announcements",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2dfe5529966b5e5804c1"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "tool": "mcp__qovest-data__index_constituent_changes",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9f54273272f99cd28701"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "tool": "mcp__qovest-data__index_return_performance",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "fb49da932bc3d10abbfd"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "tool": "mcp__qovest-data__announcement_search",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d6ddd720b5ac093d32ed"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "tool": "mcp__qovest-data__media_news_search",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "767b5914ed49e767a3ef"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "e8cedfe815391c889ae9"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "8417d820049d150f9448"
+  },
+  {
+    "case_id": "monitor-09",
+    "step": 2,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "60cdaaf7c50cd2709809"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d542cc543c2b27652e3a"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "d4c04f0b336911684692"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a5903ad268f90ddee438"
+  },
+  {
+    "case_id": "futures-01",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ab8ffdb81e89907dc9df"
+  },
+  {
+    "case_id": "futures-02",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "2371c265dc34e77dbed6"
+  },
+  {
+    "case_id": "futures-03",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "failure",
+    "subtask_record": false,
+    "observation_key": "4ce991bd1df59859f131"
+  },
+  {
+    "case_id": "futures-03",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "ac37996e5cc44c44bd29"
+  },
+  {
+    "case_id": "futures-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "38443deb7020e4fbaa14"
+  },
+  {
+    "case_id": "futures-04",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "a228a5778121d3880e51"
+  },
+  {
+    "case_id": "futures-04",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "9b1bcc0632e9b6b0e3ff"
+  },
+  {
+    "case_id": "futures-05",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "49e497374491eab4aa1a"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "6d3b8d227b4fbee2625d"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "tool": "ls",
+    "phase": "failure",
+    "subtask_record": false,
+    "observation_key": "eb3830fa5ff4d2c8893d"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "33563441c7225a033c71"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "tool": "ls",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b9d9e03652eacf4e7ead"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "df9dbbbc2fb8c51afe8b"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "tool": "read",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "3fdb0261ff6b477ca0d9"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "tool": "write",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "75d0519668aa80c6f9a9"
+  },
+  {
+    "case_id": "futures-06",
+    "step": 0,
+    "tool": "bash",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "b3396cc1ce5efea780d4"
+  },
+  {
+    "case_id": "futures-07",
+    "step": 0,
+    "tool": "mathCalculate",
+    "phase": "success",
+    "subtask_record": false,
+    "observation_key": "549356f631e7f4f3a511"
+  }
+]

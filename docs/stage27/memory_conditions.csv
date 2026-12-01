@@ -1,0 +1,6 @@
+condition,turns,original_targets,audited_targets,correct,incorrect,unknown,excluded,independent_episodes
+fresh_full_history,6,27,23,23,0,0,4,1
+latest_only,6,27,23,9,0,14,4,1
+new_conversation_same_workspace,6,27,23,9,0,14,4,1
+same_conversation,6,27,23,23,0,0,4,1
+structured_state,6,27,23,23,0,0,4,1

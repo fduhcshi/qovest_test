@@ -1,0 +1,317 @@
+[
+  {
+    "case_id": "report-01",
+    "name": "report.md",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 19246
+  },
+  {
+    "case_id": "report-10",
+    "name": "report.md",
+    "collection_status": "partial",
+    "recorded_integrity": "source_hash_unavailable",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 46927
+  },
+  {
+    "case_id": "report-10",
+    "name": "AI算力产业链竞争与风险研究.md",
+    "collection_status": "claimed_only",
+    "recorded_integrity": null,
+    "local_hash_matches_manifest": null,
+    "parse_status": "not_obtained",
+    "bytes": null
+  },
+  {
+    "case_id": "backtest-01",
+    "name": "strategy.py",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 8263
+  },
+  {
+    "case_id": "backtest-01",
+    "name": "说明报告.md",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 9793
+  },
+  {
+    "case_id": "backtest-01",
+    "name": "bt_input.json",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "valid_json",
+    "bytes": 124
+  },
+  {
+    "case_id": "backtest-01",
+    "name": "bt_output.json",
+    "collection_status": "claimed_only",
+    "recorded_integrity": null,
+    "local_hash_matches_manifest": null,
+    "parse_status": "not_obtained",
+    "bytes": null
+  },
+  {
+    "case_id": "backtest-02",
+    "name": "strategy.py",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 8264
+  },
+  {
+    "case_id": "backtest-02",
+    "name": "说明报告.md",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 10165
+  },
+  {
+    "case_id": "backtest-02",
+    "name": "result_fixed.json",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "valid_json",
+    "bytes": 826
+  },
+  {
+    "case_id": "backtest-03",
+    "name": "strategy.py",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 6233
+  },
+  {
+    "case_id": "backtest-03",
+    "name": "说明报告.md",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 11158
+  },
+  {
+    "case_id": "backtest-03",
+    "name": "bt_input.json",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "valid_json",
+    "bytes": 124
+  },
+  {
+    "case_id": "backtest-03",
+    "name": "result.json",
+    "collection_status": "claimed_only",
+    "recorded_integrity": null,
+    "local_hash_matches_manifest": null,
+    "parse_status": "not_obtained",
+    "bytes": null
+  },
+  {
+    "case_id": "backtest-04",
+    "name": "strategy.py",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 9692
+  },
+  {
+    "case_id": "backtest-04",
+    "name": "input.json",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "valid_json",
+    "bytes": 145
+  },
+  {
+    "case_id": "backtest-04",
+    "name": "backtest_result.json",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "valid_json",
+    "bytes": 1729
+  },
+  {
+    "case_id": "backtest-04",
+    "name": "说明报告.md",
+    "collection_status": "claimed_only",
+    "recorded_integrity": null,
+    "local_hash_matches_manifest": null,
+    "parse_status": "not_obtained",
+    "bytes": null
+  },
+  {
+    "case_id": "backtest-07",
+    "name": "input.json",
+    "collection_status": "retrieved",
+    "recorded_integrity": "hash_mismatch",
+    "local_hash_matches_manifest": true,
+    "parse_status": "invalid_or_incomplete_json",
+    "bytes": 6743
+  },
+  {
+    "case_id": "backtest-07",
+    "name": "nav.csv",
+    "collection_status": "retrieved",
+    "recorded_integrity": "hash_mismatch",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 18891
+  },
+  {
+    "case_id": "backtest-07",
+    "name": "strategy.py",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 9142
+  },
+  {
+    "case_id": "backtest-09",
+    "name": "input.json",
+    "collection_status": "retrieved",
+    "recorded_integrity": "hash_mismatch",
+    "local_hash_matches_manifest": true,
+    "parse_status": "invalid_or_incomplete_json",
+    "bytes": 1951
+  },
+  {
+    "case_id": "backtest-09",
+    "name": "nav.csv",
+    "collection_status": "retrieved",
+    "recorded_integrity": "hash_mismatch",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 11282
+  },
+  {
+    "case_id": "backtest-09",
+    "name": "strategy.py",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 15002
+  },
+  {
+    "case_id": "backtest-09",
+    "name": "metrics.json",
+    "collection_status": "claimed_only",
+    "recorded_integrity": null,
+    "local_hash_matches_manifest": null,
+    "parse_status": "not_obtained",
+    "bytes": null
+  },
+  {
+    "case_id": "backtest-09",
+    "name": "research_log.md",
+    "collection_status": "claimed_only",
+    "recorded_integrity": null,
+    "local_hash_matches_manifest": null,
+    "parse_status": "not_obtained",
+    "bytes": null
+  },
+  {
+    "case_id": "backtest-10",
+    "name": "input.json",
+    "collection_status": "partial",
+    "recorded_integrity": "hash_mismatch",
+    "local_hash_matches_manifest": true,
+    "parse_status": "invalid_or_incomplete_json",
+    "bytes": 50258
+  },
+  {
+    "case_id": "backtest-10",
+    "name": "nav.csv",
+    "collection_status": "claimed_only",
+    "recorded_integrity": null,
+    "local_hash_matches_manifest": null,
+    "parse_status": "not_obtained",
+    "bytes": null
+  },
+  {
+    "case_id": "backtest-10",
+    "name": "strategy.py",
+    "collection_status": "claimed_only",
+    "recorded_integrity": null,
+    "local_hash_matches_manifest": null,
+    "parse_status": "not_obtained",
+    "bytes": null
+  },
+  {
+    "case_id": "backtest-10",
+    "name": "metrics.json",
+    "collection_status": "claimed_only",
+    "recorded_integrity": null,
+    "local_hash_matches_manifest": null,
+    "parse_status": "not_obtained",
+    "bytes": null
+  },
+  {
+    "case_id": "backtest-10",
+    "name": "ATTEMPTS.md",
+    "collection_status": "claimed_only",
+    "recorded_integrity": null,
+    "local_hash_matches_manifest": null,
+    "parse_status": "not_obtained",
+    "bytes": null
+  },
+  {
+    "case_id": "monitor-09",
+    "name": "沪深300监控更新-20261112-0027.md",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 12042
+  },
+  {
+    "case_id": "futures-01",
+    "name": "合成合约口径测算.md",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 8866
+  },
+  {
+    "case_id": "futures-04",
+    "name": "result.json",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "valid_json",
+    "bytes": 2698
+  },
+  {
+    "case_id": "futures-06",
+    "name": "合成合约口径测算.md",
+    "collection_status": "retrieved",
+    "recorded_integrity": "provider_hash_matched",
+    "local_hash_matches_manifest": true,
+    "parse_status": "obtained_not_semantically_validated",
+    "bytes": 6127
+  }
+]

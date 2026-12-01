@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "model": "random_initialized_tiny_GPT2",
+  "parameters": 22256,
+  "samples_per_algorithm": 2,
+  "results": [
+    {
+      "steps": 2,
+      "algorithm": "sft",
+      "data_sha256": "1dfe9f1e0ad0b134d530098c14ed63cc1daeeaecbfe7ef35a9b651378ecdd214",
+      "model_source": "local_weights",
+      "tool_environment": null,
+      "environment_observation_loss": 0,
+      "evaluation_data_used": false,
+      "platform_improvement_measured": false
+    },
+    {
+      "steps": 2,
+      "algorithm": "dpo",
+      "data_sha256": "1dfe9f1e0ad0b134d530098c14ed63cc1daeeaecbfe7ef35a9b651378ecdd214",
+      "model_source": "local_weights",
+      "tool_environment": null,
+      "environment_observation_loss": 0,
+      "evaluation_data_used": false,
+      "platform_improvement_measured": false
+    },
+    {
+      "steps": 2,
+      "algorithm": "reinforce",
+      "data_sha256": "1dfe9f1e0ad0b134d530098c14ed63cc1daeeaecbfe7ef35a9b651378ecdd214",
+      "model_source": "local_weights",
+      "tool_environment": "bounded_safe_ast_calculator",
+      "environment_observation_loss": 0,
+      "evaluation_data_used": false,
+      "platform_improvement_measured": false
+    }
+  ],
+  "scope": "actual optimizer/serialization smoke only; no quality improvement, no platform model training",
+  "torch": "2.2.2"
+}

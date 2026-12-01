@@ -1,0 +1,5 @@
+family,planned,execution_completed,files_retrieved,files_not_required,numerically_evaluable,needs_review
+backtest,1,1,1,0,1,1
+futures,1,1,0,1,1,1
+monitor,1,1,0,1,0,1
+report,2,2,1,1,2,2

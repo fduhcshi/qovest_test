@@ -1,0 +1,17 @@
+{
+  "controlled": {
+    "n_clusters": 4,
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "method": "equal_weight_cluster_percentile_bootstrap",
+    "inference": "exploratory_no_significance_claim"
+  },
+  "live": {
+    "n_clusters": 0,
+    "mean": null,
+    "ci95": null
+  }
+}

@@ -1,0 +1,11 @@
+algorithm: sft
+model_path: .private/models/base
+dataset: data/independent_training/train.jsonl
+output: outputs/training/sft-001
+epochs: 1
+learning_rate: 0.00002
+beta: 0.1
+seed: 42
+max_length: 512
+device: cpu
+max_new_tokens: 32

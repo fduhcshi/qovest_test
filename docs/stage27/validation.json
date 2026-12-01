@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-11-12T07:59:44.878129+00:00",
+  "tests": 82,
+  "failures": 0,
+  "scope": "implementation_regression_and_calibration_boundary_tests_not_platform_quality",
+  "cohort": 27,
+  "original_files": 988,
+  "original_files_modified": 0,
+  "new_platform_generation_requests": 0,
+  "extra_llm_judge_api_calls": 0
+}

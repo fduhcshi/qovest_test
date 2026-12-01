@@ -1,0 +1,29 @@
+{
+  "source": "independent_deterministic_sanity_check",
+  "before": {
+    "revenue": 1200,
+    "margin": 0.3,
+    "expense": 160,
+    "tax": 0.25,
+    "shares": 200,
+    "profit": 150.0,
+    "eps": 0.75
+  },
+  "after": {
+    "revenue": 1200,
+    "margin": 0.28,
+    "expense": 160,
+    "tax": 0.25,
+    "shares": 200,
+    "profit": 132.00000000000006,
+    "eps": 0.6600000000000003
+  },
+  "recomputed_nodes": [
+    "profit",
+    "eps"
+  ],
+  "relative_reduction_interpretation_profit": 61.44000000000001,
+  "full_recompute_equal": false,
+  "platform_improvement_tested": false,
+  "training_effect_tested": false
+}

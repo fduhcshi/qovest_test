@@ -1,0 +1,15 @@
+run:
+  dataset_path: data/research40/cases.jsonl
+  max_cases: 40
+  repetitions: 1
+  max_attempts: 3
+  batch_size: 10
+  max_active_jobs: 10
+  max_user_messages: 900
+  max_wall_time_seconds: 172800
+http:
+  task_deadline_seconds: 14400
+monitoring:
+  execution_mode: client_scheduled
+backtest:
+  local_execution_enabled: true

@@ -1,0 +1,4 @@
+mode,case_id,original_correct,calibrated_correct,targets,duration_seconds,visible_tool_calls,independent_cases
+light,report-03,2,4,4,67.89508096408099,0,1
+standard,report-03,3,4,4,64.50914163980633,1,1
+deep,report-03,2,4,4,38.41154728643596,1,1

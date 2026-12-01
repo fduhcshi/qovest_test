@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qovest-eval"
+version = "0.1.0"
+description = "Evidence-based financial research agent evaluation workbench"
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.27,<0.29", "PyYAML>=6,<7", "Markdown>=3.7,<4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.14,<1"]
+training = ["torch>=2.2,<3", "transformers>=4.46,<5", "safetensors>=0.4,<1", "numpy>=1.24,<2; python_version<'3.13'"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[project.scripts]
+qovest-eval = "qovest_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+qovest_eval = ["web_assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
