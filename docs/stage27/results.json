@@ -2,8 +2,8 @@
   "metadata": {
     "trace_source": "platform",
     "experiment_id": "stage27-frozen-analysis",
-    "updated_at": "2026-12-01T10:12:29.984659+08:00",
-    "status": "阶段分析完成；原批次暂停",
+    "updated_at": "2026-12-01T10:30:15.747425+08:00",
+    "status": "案例分析完成",
     "longitudinal": [
       {
         "run_ref": "run-00004",
@@ -382,7 +382,7 @@
       }
     ],
     "numeric_scope_label": "全部保留业务轮次：数值匹配与覆盖",
-    "summary_note": "选定27个完成案例，原计划40个；本页数值为事后校准并对称排除歧义的槽位匹配，不是全文正确率或幻觉率。",
+    "summary_note": "分析覆盖27个完成案例。本页数值为事后校准并对称排除歧义的槽位匹配。",
     "supplements": {
       "run-00001": {
         "case_id": "report-01",

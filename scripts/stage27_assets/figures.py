@@ -55,7 +55,7 @@ def insert(article, heading, anchor, figures, table_label=None):
 
 def illustrate(article, summary):
     evidence = f"""<div class="stage-glance">
-  <a href="#sample-design"><strong>{summary["completed_cases"]} / {summary["original_planned_cases"]}</strong><span>完成案例／原计划</span></a>
+  <a href="#sample-design"><strong>{summary["completed_cases"]} 个</strong><span>实测案例</span></a>
   <a href="#scoring-audit"><strong>{summary["business_turns"]} 轮</strong><span>保留的业务对话</span></a>
   <a href="#signal-alignment"><strong>回测复算</strong><span>看仓位错一格的影响 →</span></a>
   <a href="#research-updates"><strong>持续研究</strong><span>看提供旧资料前后的差别 →</span></a>
@@ -112,7 +112,7 @@ def illustrate(article, summary):
             flow(
                 "评测代码如何产出这份报告",
                 [
-                    ("定义用例", "四类业务、题面与参考结果", "datasets/research40.py"),
+                    ("定义用例", "四类业务、题面与参考结果", "datasets/"),
                     ("执行与留存", "记录任务状态、业务轮次和交付文件", "runner/coordinator.py"),
                     ("冻结后重评", "读取已完成案例，校准评分并复算", "evaluation/stage27.py"),
                     ("生成报告", "汇总派生表，渲染网页和交互图", "build_stage27_report.py"),

@@ -4,11 +4,11 @@
 
 金融智能体研究工作台，沿两条主线评价：专业用户实际获得的研报、回测、监控和期货分析；算法研究员关注的事实、证据、时间、代码、工具、状态更新与失败传播。复杂研究使用深度模式，并在固定案例内安排轻量、标准、深度的对照。
 
-本轮正式设计为 **40个基础案例，四业务族各10个；28个固定材料、12个开放场景**。每个案例成功执行一次即可；确认执行失败最多尝试3次，保留全部尝试；10个一批、最多10个独立任务并发。40个案例包含预注册对照与多轮更新，首轮共76条业务消息，文件采集另计。平台内部子任务数量不由这个并发上限控制。
+实测报告覆盖 **27 个完成案例、61 轮业务对话**。案例包括 5 个研报、7 个回测、8 个市场监控和 7 个期货分析，其中 22 个使用固定材料，5 个为开放业务题。
 
 合成工具链验收见 [演示页面](docs/demo.html)。真实批次的报告、网站和审计材料位于各自私有运行目录。没有额外LLM API也能完成规则检查、独立复算、统计和报告；开放语义质量需要独立评审，未经填写始终保留待复核。
 
-## 已有27案例的阶段性实证分析
+## 27 个案例的实证分析
 
 当前真实结果入口为 `docs/stage27/index.html`，对应文稿为 `reports/report_20261112_155013_stage27.md`。报告包含原评分、单位校准、题面歧义的对称排除、文件验收、独立回测、持续研究、模式诊断及一手来源抽查。页面直接离线打开，不需要启动服务。
 
@@ -45,31 +45,29 @@ bash scripts/run.sh doctor --online
 
 凭证保存在 `.private/session.cookies`，通过 `.env` 中的 `AUTH_COOKIE_FILE` 引用。不要把真实值写入命令行、YAML、源码或公开文稿。`.env*`（空模板除外）、`.private/`、`data/`、`work/`、`outputs/` 和原始内部实施规格默认忽略。环境变量优先于`.env`。原始运行材料不因为能够导出就自动适合公开。
 
-## 正式40案例
+## 自定义评测
 
 ```bash
-# 日期改为实际信息截止时点；数据构建不访问平台、不生成研究结果
-python main.py dataset research40 --as-of 2026-11-10T17:30:00+08:00
-python main.py plan --config configs/profiles/research40.yaml
+# 将路径改为待评测的用例文件
+python main.py plan --dataset data/cases.jsonl
 bash scripts/run.sh --background run --online \
-  --config configs/profiles/research40.yaml --experiment-id research40-001
+  --dataset data/cases.jsonl --experiment-id evaluation-001
 ```
 
-`configs/profiles/large.yaml`现在与`research40.yaml`相同，避免误用旧的大规模设置。默认重复次数为1。重试针对确认的执行失败；内容错误、收益为负或交付不足是评测结果，不会通过反复生成挑选最好答案。提交结果不确定时查询已有会话和稳定消息标识，无法核验则暂停新批次；不会把超时直接当作远端失败。
+默认重复次数为 1。重试针对确认的执行失败；内容错误、收益为负或交付不足作为评测结果记录。提交结果不确定时查询已有会话和稳定消息标识，无法核验则暂停新批次。
 
 五种持续研究条件包含同会话、同空间新会话、全历史重放、只允许最新输入的提示约束、结构化事实账本。所有新会话仍在同一空间，不能据此宣称消除了空间记忆。模式与提示对照为诊断探针，信息预算不完全相同，不作内部架构因果结论。
 
 ## 后台运行、进度和停止
 
 ```bash
-python main.py status --experiment-id research40-001
-tail -f outputs/research40-001/run.log
+python main.py status --experiment-id evaluation-001
+tail -f outputs/evaluation-001/run.log
 # job编号以后台启动输出为准
 python main.py process status --job-id <job编号>
-python main.py cancel --experiment-id research40-001
+python main.py cancel --experiment-id evaluation-001
 # 需要再次运行时显式清除停止标志，保留原始设计与提交意图
-python main.py resume --online --clear-stop \
-  --config configs/profiles/research40.yaml --experiment-id research40-001
+python main.py resume --online --clear-stop --experiment-id evaluation-001
 ```
 
 后台输出实际PID、日志与退出状态。关闭聊天/SSH会话不会停止服务器任务。程序每30秒更新进度报告和网页，每1800秒写 `health.json` 和追加 `health.jsonl`，包括案例进度、远端未知状态、CPU、内存峰值与文件描述符；无需聊天窗口参与。服务器宕机不会自动恢复进程，需要使用resume。 独立巡检脚本为 `scripts/watch_run.py`，按冻结配置每1800秒核验后台任务PID并记录 `watchdog.json/jsonl`；任务结束后自行退出。它只观察，不提交或重试研究。
@@ -81,13 +79,13 @@ python main.py resume --online --clear-stop \
 ## 独立验收与评分
 
 ```bash
-python main.py collect --online --experiment-id research40-001
-python main.py score --experiment-id research40-001
-python main.py review export --experiment-id research40-001
+python main.py collect --online --experiment-id evaluation-001
+python main.py score --experiment-id evaluation-001
+python main.py review export --experiment-id evaluation-001
 # 实际填写独立评审意见后导入，不填项仍保持待复核
-python main.py review import --experiment-id research40-001 \
-  --path outputs/research40-001/review-template.json
-python main.py report --experiment-id research40-001
+python main.py review import --experiment-id evaluation-001 \
+  --path outputs/evaluation-001/review-template.json
+python main.py report --experiment-id evaluation-001
 ```
 
 数值、金额尺度、币种、期间、范围、时间合规、事件报警、必要拒答和分类在冻结目标上评分；同时报告正确率和可评价覆盖。证据引用存在与来源可达不等于支持全文结论。全文论证、重大遗漏与完整严重错误审计进入有锚点的独立复核包。

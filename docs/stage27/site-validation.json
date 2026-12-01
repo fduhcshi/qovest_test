@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "checked_at": "2026-12-01T02:13:30.332Z",
+  "checked_at": "2026-12-01T02:30:41.761Z",
   "browser": "Chromium 158.0.8127.88",
   "offline_file_url": true,
   "portable_copy": true,
@@ -26,7 +26,7 @@
     1024,
     1440
   ],
-  "entry_html_bytes": 27459,
-  "initial_resource_bytes": 1119415,
-  "total_directory_bytes": 2233480
+  "entry_html_bytes": 27146,
+  "initial_resource_bytes": 1119037,
+  "total_directory_bytes": 2232857
 }

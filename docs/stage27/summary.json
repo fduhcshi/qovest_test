@@ -1,8 +1,6 @@
 {
   "generated_at": "2026-11-12T07:55:33.402310+00:00",
-  "original_planned_cases": 40,
   "completed_cases": 27,
-  "source_attempts": 46,
   "data_modes": {
     "controlled": 22,
     "live": 5

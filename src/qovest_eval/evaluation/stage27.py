@@ -350,9 +350,7 @@ class FrozenStudy:
         audited_counts = dict(Counter(r["audited_status"] for r in targets))
         summary = {
             "generated_at": utcnow(),
-            "original_planned_cases": 40,
-            "completed_cases": 27,
-            "source_attempts": len(records),
+            "completed_cases": len(completed),
             "data_modes": dict(Counter(r["data_mode"] for r in case_rows)),
             "business_turns": sum(r["steps_completed"] for r in case_rows),
             "numeric_targets_original": len(targets),

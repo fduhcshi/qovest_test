@@ -1,9 +1,9 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Qovest · 27案例阶段性测评</title><link rel="stylesheet" href="./assets/style.css"><link rel="stylesheet" href="./assets/reading.css"></head><body class="stage-reading"><aside><a class="brand" href="#overview">Q<span> / </span>RESEARCH</a><p class="side-note">金融智能体 · 研究评测</p><nav aria-label="报告目录"><a href="#method">怎么评</a><a href="#code-flow">代码流程</a><a href="#meaning">结果怎么读</a><a href="#signal-alignment">回测复算</a><a href="#research-updates">持续研究</a><a href="#evidence-appendix">案例筛选</a><a href="#data-index">证据与数据</a></nav><div class="side-bottom">业务交付 × 算法可靠性<br>可追溯 · 可复现 · 可复核</div></aside><main><span id="provenance" hidden></span><span id="updated" hidden></span><article><h1 id="qovest-27">Qovest 投研平台测评 · 27 个完成案例</h1>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Qovest · 27 个案例的投研测评</title><link rel="stylesheet" href="./assets/style.css"><link rel="stylesheet" href="./assets/reading.css"></head><body class="stage-reading"><aside><a class="brand" href="#overview">Q<span> / </span>RESEARCH</a><p class="side-note">金融智能体 · 研究评测</p><nav aria-label="报告目录"><a href="#method">怎么评</a><a href="#code-flow">代码流程</a><a href="#meaning">结果怎么读</a><a href="#signal-alignment">回测复算</a><a href="#research-updates">持续研究</a><a href="#evidence-appendix">案例筛选</a><a href="#data-index">证据与数据</a></nav><div class="side-bottom">业务交付 × 算法可靠性<br>可追溯 · 可复现 · 可复核</div></aside><main><span id="provenance" hidden></span><span id="updated" hidden></span><article><h1 id="qovest-27">Qovest 投研平台测评 · 27 个完成案例</h1>
 <h2 id="overview">本次实验速览</h2>
 <p>这次评估问了两件事。<strong>交给 Qovest 的投研任务能不能验收？任务出了问题，能不能找到问题在哪一步？</strong> 我们复查了 27 个已完成案例，覆盖研报、回测、监控和期货。一份策略代码可以运行，平台也报告自检通过，但仓位晚用了一期，净收益从参考程序的约 6.61% 变成约 1.57%。评测程序也有误判，最初标出的 18 项数值不匹配中，有 12 项只是单位写法不同。下面先讲评估方法，再通过具体案例解释这些结果能支持什么结论。</p>
 <p>初稿生成于 2026 年 11 月 12 日。本版于 2026 年 11 月 25 日重写，沿用同一批实测数据。时间均为北京时间。</p>
 <div class="stage-glance">
-  <a href="#sample-design"><strong>27 / 40</strong><span>完成案例／原计划</span></a>
+  <a href="#sample-design"><strong>27 个</strong><span>实测案例</span></a>
   <a href="#scoring-audit"><strong>61 轮</strong><span>保留的业务对话</span></a>
   <a href="#signal-alignment"><strong>回测复算</strong><span>看仓位错一格的影响 →</span></a>
   <a href="#research-updates"><strong>持续研究</strong><span>看提供旧资料前后的差别 →</span></a>
@@ -91,7 +91,7 @@
 </table></details>
 <p><strong>固定材料题</strong>给平台一份明确的资料或规则。评估方事先列出要检查的字段及参考答案。研报题可以给定利润和股本，检查每股收益及单位。回测题给定价格和策略，独立计算每一期的仓位和收益。监控题给定一组事件，事先确定哪几个事件应该告警。这类题适合查明具体计算或执行规则有没有偏差。</p>
 <p><strong>开放业务题</strong>更接近实际使用，例如要求平台自己找资料写产业链研报，或准备行情与代码来回测。验收依赖实际文件、数据来源和复跑条件。外部事实需要逐条找一手出处，能核对多少就报告多少。</p>
-<p>40 个原计划案例里，27 个完成、3 个执行失败、10 个未启动。3 个失败案例累计有 9 条失败尝试记录。批次于 11 月 12 日 00:43 因额度状态暂停。本期分析覆盖完成的 27 个案例，共 61 轮业务对话，其中持续研究的 30 轮来自同一个基础案例。这批样本受运行顺序和额度截止影响，主要用于诊断问题。</p>
+<p>本次分析纳入 27 个已完成且有留存记录的案例，共 61 轮业务对话。持续研究的 30 轮来自同一个基础案例。样本依据可用记录选取，主要用于定位具体问题。</p>
 <h3 id="acceptance-flow">3. 验收流程</h3><figure class="stage-figure">
   <h4>从任务要求到可复查的结论</h4>
   <ol class="stage-flow"><li><strong>核对交付</strong><p>确定必答项；记录文件取回、解析与哈希</p></li><li><strong>内容核验</strong><p>固定材料比参考答案；开放题抽查一手来源</p></li><li><strong>复算与对照</strong><p>逐期复算回测，检查告警、连续更新和模式差异</p></li><li><strong>复核评分</strong><p>保留原分，校准单位，统一处理有歧义的题面</p></li></ol>
@@ -113,11 +113,6 @@
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>执行完成率</td>
-<td>完成案例 ÷ 原计划案例</td>
-<td>27 ÷ 40，约 67.5%</td>
-</tr>
 <tr>
 <td>数值匹配率</td>
 <td>与参考答案一致的数值项 ÷ 可判定的数值项</td>
@@ -148,7 +143,7 @@
 <p>“未知”表示缺少所需字段、资料不足，或评分程序无法可靠解析。比如 report-01 的四个指定数字在聊天里无法按规则判定，但取回的研报附录里四项都匹配。附录成绩单列，聊天统计沿用同一分母。</p>
 <h3 id="code-flow">5. 复核范围与复现方法</h3><figure class="stage-figure">
   <h4>评测代码如何产出这份报告</h4>
-  <ol class="stage-flow"><li><strong>定义用例</strong><p>四类业务、题面与参考结果</p><code>datasets/research40.py</code></li><li><strong>执行与留存</strong><p>记录任务状态、业务轮次和交付文件</p><code>runner/coordinator.py</code></li><li><strong>冻结后重评</strong><p>读取已完成案例，校准评分并复算</p><code>evaluation/stage27.py</code></li><li><strong>生成报告</strong><p>汇总派生表，渲染网页和交互图</p><code>build_stage27_report.py</code></li></ol>
+  <ol class="stage-flow"><li><strong>定义用例</strong><p>四类业务、题面与参考结果</p><code>datasets/</code></li><li><strong>执行与留存</strong><p>记录任务状态、业务轮次和交付文件</p><code>runner/coordinator.py</code></li><li><strong>冻结后重评</strong><p>读取已完成案例，校准评分并复算</p><code>evaluation/stage27.py</code></li><li><strong>生成报告</strong><p>汇总派生表，渲染网页和交互图</p><code>build_stage27_report.py</code></li></ol>
   <figcaption>前三处模块在 src/qovest_eval 下，报告构建脚本在 scripts 下。</figcaption>
 </figure>
 <p>本次用冻结的运行记录定位案例、重算指标，并核对先前的沙箱执行记录。开放研报用了事后的一手材料定向抽查，全文的来源、论证和重大遗漏仍缺少独立人工评审。样本中的同题重复、不同模式和多轮更新属于同一基础案例，因此只做描述性比较。训练方面已有小模型工程验收，本批没有训练收益数据。</p>

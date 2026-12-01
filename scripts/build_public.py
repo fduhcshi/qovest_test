@@ -80,7 +80,7 @@ def main():
             for c in load_cases(suite_path)
         ]
         atomic_write(directory / "summaries/case_catalog.csv", csv_text(catalog), private=True)
-        template += "完整业务评测预注册40个基础案例，28个固定材料场景、12个开放场景；首轮76条业务消息，最多10路分批，成功不重复，确认失败最多3次。详细场景如下，表格是任务设计而非执行成绩。\n\n|编号|业务|场景|数据环境|轮次|\n|---|---|---|---|---|\n"
+        template += "下表为可选用例目录。实测案例与结果见公开评测报告。\n\n|编号|业务|场景|数据环境|轮次|\n|---|---|---|---|---|\n"
         for c in catalog:
             template += (
                 f"|{c['case_id']}|{c['family']}|{c['title']}|{c['data_mode']}|{c['steps']}|\n"

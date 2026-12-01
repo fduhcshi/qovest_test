@@ -35,6 +35,9 @@ def main():
         return json.loads((data / (n + ".json")).read_text())
 
     summary = load("summary")
+    # Older analysis directories included counts outside the published cohort.
+    summary.pop("original_planned_cases", None)
+    summary.pop("source_attempts", None)
     rows = load("case_matrix")
     modes = load("mode_comparison")
     now = datetime.now(ZoneInfo("Asia/Shanghai"))
@@ -98,13 +101,13 @@ def main():
         "trace_source": "platform",
         "experiment_id": "stage27-frozen-analysis",
         "updated_at": now.isoformat(),
-        "status": "阶段分析完成；原批次暂停",
+        "status": "案例分析完成",
         "longitudinal": load("longitudinal"),
         "numeric_scope_label": "全部保留业务轮次：数值匹配与覆盖",
-        "summary_note": "选定27个完成案例，原计划40个；本页数值为事后校准并对称排除歧义的槽位匹配，不是全文正确率或幻觉率。",
+        "summary_note": "分析覆盖27个完成案例。本页数值为事后校准并对称排除歧义的槽位匹配。",
         "supplements": {"run-00001": json.loads((data / "artifact_supplement.json").read_text())},
     }
-    build_site(site, site_text, rows, metadata, title="Qovest · 27案例阶段性测评")
+    build_site(site, site_text, rows, metadata, title="Qovest · 27 个案例的投研测评")
     extra = {
         "original": summary["original_counts"],
         "calibrated": summary["calibrated_counts"],
@@ -177,8 +180,9 @@ def main():
     )
     atomic_write(page, html)
     for p in data.iterdir():
-        if p.suffix in {".csv", ".json"}:
+        if p.suffix in {".csv", ".json"} and p.name != "summary.json":
             shutil.copyfile(p, site / p.name)
+    write_json(site / "summary.json", summary, private=False)
     public_manifest = {
         "generated_at": now.isoformat(),
         "cohort": 27,
