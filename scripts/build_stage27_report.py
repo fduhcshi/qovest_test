@@ -8,13 +8,18 @@ import json
 import re
 import shutil
 from datetime import datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
+
+from stage27_assets.figures import illustrate
 
 from qovest_eval.evaluation.ledger import Fact, FactLedger
 from qovest_eval.evaluation.rules import RuleEvaluator
 from qovest_eval.models import CaseSpec, atomic_write, write_json
 from qovest_eval.reporting.builder import build_site
 from qovest_eval.settings import ROOT
+
+ASSETS = Path(__file__).resolve().parent / "stage27_assets"
 
 
 def main():
@@ -105,6 +110,9 @@ def main():
         "calibrated": summary["calibrated_counts"],
         "audited": summary["audited_counts"],
         "modes": modes,
+        "memory": load("memory_conditions"),
+        "delivery": summary["artifact_case_statuses"],
+        "backtest": next(row for row in load("backtest_audit") if row["case_id"] == "backtest-04"),
     }
     atomic_write(
         site / "stage-data.js",
@@ -112,29 +120,10 @@ def main():
         + json.dumps(extra, ensure_ascii=False).replace("<", "\\u003c")
         + ";\n",
     )
-    atomic_write(
-        site / "stage-extra.js",
-        """(function(){
-      const d=window.STAGE_EXTRA;
-      const c=echarts.init(document.getElementById('calibration-chart'));
-      const groups=[d.original,d.calibrated,d.audited];
-      c.setOption({animation:false,color:['#8681c7','#bc7185','#a4aec7','#83aadf'],tooltip:{trigger:'axis'},legend:{bottom:0},grid:{top:25,left:45,right:15,bottom:65},xAxis:{type:'category',data:['原规则','单位等价校准','歧义对称排除']},yAxis:{type:'value',name:'目标数'},series:[['correct','数值匹配'],['incorrect','不匹配'],['unknown','未知'],['excluded_protocol_ambiguity','题面歧义排除']].map(([key,name])=>({name,type:'bar',stack:'targets',data:groups.map(g=>g[key]||0)}))});
-      const m=echarts.init(document.getElementById('mode-audit-chart'));
-      m.setOption({animation:false,color:['#83aadf','#8681c7'],tooltip:{trigger:'axis'},legend:{bottom:0},grid:{top:25,left:45,right:15,bottom:65},xAxis:{type:'category',data:d.modes.map(r=>r.mode)},yAxis:{type:'value',name:'匹配目标 / 4',min:0,max:4,minInterval:1},series:[{name:'旧规则',type:'bar',data:d.modes.map(r=>r.original_correct)},{name:'单位校准后',type:'bar',data:d.modes.map(r=>r.calibrated_correct)}]});
-      const appendix=document.getElementById('evidence-appendix');
-      appendix.addEventListener('toggle',()=>{
-        if(!appendix.open)return;
-        requestAnimationFrame(()=>document.querySelectorAll(
-          '#chart,#quality-chart,#memory-chart,#calibration-chart,#mode-audit-chart'
-        ).forEach(el=>echarts.getInstanceByDom(el)?.resize()));
-      });
-      appendix.open=false;
-      window.addEventListener('resize',()=>{if(appendix.open){c.resize();m.resize();}});
-    })();""",
-    )
+    shutil.copyfile(ASSETS / "stage-extra.js", site / "stage-extra.js")
+    shutil.copyfile(ASSETS / "reading.css", site / "assets/reading.css")
     page = site / "index.html"
     html = page.read_text()
-    block = '<section id="audit-figures"><div class="eyebrow">EVALUATOR AUDIT / 评测器校准</div><h2>评分变化需要有证据</h2><p>以下两图为固定分析范围，不随上方案例筛选变化。第一图始终覆盖同一174个原始目标；第二图仅为一个案例的三模式诊断，不作总体排名。</p><h3>原规则、单位校准与题面歧义排除</h3><div id="calibration-chart" class="analysis-chart"></div><h3>同一题的数值匹配：虚假的模式差异如何消失</h3><div id="mode-audit-chart" class="analysis-chart"></div></section>'
     overview_start = html.index('<section id="overview">')
     results_start = html.index('<section id="results">')
     report_start = html.index('<section id="method">')
@@ -154,6 +143,7 @@ def main():
             article,
             count=1,
         )
+    article = illustrate(article, summary)
     dashboard = (
         html[results_start:report_start]
         .replace(
@@ -164,8 +154,10 @@ def main():
         .replace("质量图使用最终交付的预定义目标", "质量图使用保留的业务轮次数值目标")
     )
     nav = (
-        '<nav><a href="#method">怎么评</a><a href="#meaning">结果怎么读</a>'
-        '<a href="#data-index">证据与数据</a></nav>'
+        '<nav aria-label="报告目录"><a href="#method">怎么评</a>'
+        '<a href="#code-flow">代码流程</a><a href="#meaning">结果怎么读</a>'
+        '<a href="#signal-alignment">回测复算</a><a href="#research-updates">持续研究</a>'
+        '<a href="#evidence-appendix">案例筛选</a><a href="#data-index">证据与数据</a></nav>'
     )
     head = re.sub(r"<nav>.*?</nav>", nav, html[:overview_start], count=1)
     head = head.replace("<body>", '<body class="stage-reading">')
@@ -176,56 +168,12 @@ def main():
         + article
         + '<details id="evidence-appendix" open><summary>展开案例筛选、图表与导出</summary>'
         + dashboard
-        + block
         + "</details>"
         + html[footer_start:]
     )
     html = html.replace(
         "</body>",
         '<script src="./stage-data.js"></script><script src="./stage-extra.js"></script></body>',
-    )
-    atomic_write(
-        site / "assets/reading.css",
-        """
-.stage-reading {
-  --ink: #262943;
-  --muted: #525a74;
-  --line: #dbdff0;
-  --paper: #f9faff;
-  --accent: #53499c;
-  --chart-primary: #8681c7;
-  --chart-secondary: #83aadf;
-  background: linear-gradient(155deg, #f6f2ff 0, var(--paper) 420px);
-}
-.stage-reading aside {background: linear-gradient(155deg, #ebe3fa, #e6effc);}
-.stage-reading main {max-width: 1240px; padding-top: 54px;}
-.stage-reading article > h1, .stage-reading article > h2 {color: #363061;}
-.stage-reading article strong {color: #3d3767;}
-.stage-reading nav a {color: #464878;}
-.stage-reading nav a:hover, .stage-reading nav a:focus-visible {color: var(--accent);}
-.stage-reading article table th, .stage-reading #results th {
-  color: #3b4269;
-  background: #eaf0fc;
-}
-.stage-reading article table tr:nth-child(even) td {background: #f4f2fc;}
-.stage-reading article code, .stage-reading article pre {background: #edeafa;}
-.stage-reading button, .stage-reading select {border-color: #cbd0e8;}
-.stage-reading button:hover {background: #ece8f9;}
-.stage-reading article > h1 {margin: 0 0 24px; font-size: clamp(29px, 4vw, 44px);}
-.stage-reading article > h2:first-of-type {border: 0; margin: 0; padding: 0;}
-.stage-reading article {font-size: 16px;}
-.stage-reading article p {max-width: 50em;}
-.stage-reading aside .subnav, .stage-reading .side-bottom, .stage-reading .reload {display: none;}
-.stage-reading details {margin: 34px 0 30px; border-block: 1px solid var(--line); padding: 14px 0;}
-.stage-reading summary {cursor: pointer; color: var(--accent); font-weight: 650;}
-.stage-reading details section:first-of-type {padding-top: 24px;}
-@media(max-width:700px) {
-  .stage-reading main {padding-top: 24px;}
-  .stage-reading article {font-size: 15px;}
-  .stage-reading td, .stage-reading th {min-width: 72px;}
-}
-""".strip()
-        + "\n",
     )
     atomic_write(page, html)
     for p in data.iterdir():

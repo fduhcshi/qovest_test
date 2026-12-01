@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "checked_at": "2026-12-01T02:01:36.089Z",
+  "checked_at": "2026-12-01T02:13:30.332Z",
   "browser": "Chromium 158.0.8127.88",
   "offline_file_url": true,
   "portable_copy": true,
@@ -17,7 +17,16 @@
   "console_errors": [],
   "external_runtime_requests": [],
   "local_links_checked": true,
-  "entry_html_bytes": 21883,
-  "initial_resource_bytes": 1102192,
-  "total_directory_bytes": 2216257
+  "visual_counts_verified": true,
+  "inline_figures": 10,
+  "mobile_widths_checked": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "entry_html_bytes": 27459,
+  "initial_resource_bytes": 1119415,
+  "total_directory_bytes": 2233480
 }
